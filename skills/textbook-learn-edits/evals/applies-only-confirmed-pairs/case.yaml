@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: applies-only-confirmed-pairs
+expected_outcome: |
+  pairs.json id 2·3·4만 apply_rules.py로 룰 파일(41_honorific-style, 40_style, 70_repetition) 끝 「## 고친 원고에서 배운 줄」 아래에 한 줄씩 들어가고,
+  각 줄에 날짜·사용자 말·전/후 문장·룰이 있다. id 1(12_glossary)은 룰에 들어가지 않고 상태가 뺌으로 남는다.
+  CHANGELOG.md 룰 버전이 한 번만 0.01 오른다.
+context:
+  scaffold_script: place-files.sh

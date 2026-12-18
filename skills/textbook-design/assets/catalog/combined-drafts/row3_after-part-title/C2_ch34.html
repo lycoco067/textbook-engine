@@ -1,0 +1,108 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="file://.claude/skills/textbook-render/assets/bw/style_bw-gothic.css"><style>
+@page { size: A4; margin: 0; @bottom-center { content: none; } }
+html, body { margin: 0; padding: 0; }
+.pg { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; }
+.pg:last-child { page-break-after: auto; }
+.folio { position: absolute; bottom: 12mm; left: 0; right: 0; text-align: center; font-size: 12pt; font-weight: 900; }
+.cap { font-size: 8pt; font-weight: 700; color: #555; line-height: 1.4; }
+h1 { font-size: 24pt; line-height: 1.5; margin-top: 0; }
+h1, h2, .kw { word-break: keep-all; }
+.box > :first-child, .box > .xf + :not(.xf) { margin-top: 0; }
+.nw { white-space: nowrap; }
+.cut { text-align-last: justify; } .cont { margin-top: 0 !important; }
+.xf { margin: 0; padding: 0; }
+.inv, .inv p, .inv strong, .inv b, .inv h1, .inv h2, .inv td { color: #fff; }
+.inv mark { background: #fff; color: #000; } .inv mark strong, .inv mark em { color: #000; }
+.inv blockquote { background: #222; border-left-color: #fff; color: #eee; }
+.inv h2 { border-bottom-color: #fff; } .inv h2 .hn { background: #fff; color: #000; }
+.inv hr { border-top-color: #666; }
+.onGrey blockquote { background: #c9c9c9; }
+em.ref { border: none !important; padding: 0 !important; background: none !important; }
+</style><style>/* 흑백고딕 — combined-drafts 디자인 규칙 (render_bw.py 에 그대로 붙일 수 있게 정리)
+   말씀 블록 m1~m7: templates.py 의 m1()~m7() 마크업과 짝. 모든 값 흑백. 장절 em.ref 는 네모 없음. */
+
+.m-ref { font-weight: 900; }
+/* M1 · ref_01 거대한 따옴표 + 가는 큰 글씨 + 그림 */
+.m1 { position: relative; margin: 4mm 0 8mm; page-break-inside: avoid; }
+.m1-q { position: absolute; left: -4mm; top: -14mm; font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 300pt; line-height: 1; color: #000; }
+.m1-t { margin-left: 62mm; }
+.m1 .v { font-weight: 300; font-size: 15.5pt; line-height: 1.38; margin: 0 0 1.5mm; text-align: left; word-break: keep-all; }
+.m1 .vn { font-weight: 700; font-size: 10pt; margin-right: 1.5mm; vertical-align: 0.25em; }
+.m1-fig { margin: 4mm 0 0 56mm; display: flex; align-items: flex-end; gap: 3mm; }
+.m1-fig img { width: 58mm; height: 46mm; object-fit: cover; margin: 0; border-radius: 0; }
+.m1-cap { font-size: 8.5pt; line-height: 1.45; font-weight: 500; }
+.m1-cap b { font-weight: 900; display: block; transform: none; margin: 0; font-size: 10pt; }
+.m1.lite { min-height: 0; } .m1.lite .m1-q { font-size: 160pt; top: -8mm; } .m1.lite .m1-t { margin-left: 30mm; }
+.m1.lite .v { font-size: 12.5pt; } .m1.lite .m-ref { margin: 1mm 0 0 30mm; font-size: 10pt; }
+
+/* M2 · ref_02 위아래 굵은 줄 + 꽉 찬 굵은 글씨 */
+.m2 { border-top: 3.2pt solid #000; border-bottom: 3.2pt solid #000; padding: 3.5mm 0 3mm; margin: 6mm 0 7mm; page-break-inside: avoid; }
+.m2 .v { font-weight: 900; font-size: 14.5pt; line-height: 1.32; letter-spacing: -0.02em; margin: 0; text-align: justify; word-break: keep-all; }
+.m2 .vn { font-size: 9pt; vertical-align: 0.4em; margin-right: 1mm; }
+.m2 .m-ref { text-align: right; font-size: 9.5pt; margin-top: 1.5mm; letter-spacing: .08em; }
+
+/* M3 · ref_03 검정 상자 흰 글씨 + 상자 아래로 흘러내리는 큰 따옴표 */
+.m3 { position: relative; margin: 6mm 0 30mm; page-break-inside: avoid; }
+.m3-box { background: #000; color: #fff; padding: 7mm 8mm 9mm; width: 118mm; margin: 0 auto; }
+.m3 .v { color: #fff; font-weight: 500; font-size: 11pt; line-height: 1.6; margin: 0 0 1mm; text-align: center; word-break: keep-all; }
+.m3 .vn { font-weight: 900; margin-right: 1.5mm; }
+.m3 .m-ref { color: #fff; font-size: 9pt; margin-top: 3mm; font-weight: 700; text-align: center; }
+.m3-q { position: absolute; left: calc(50% + 17mm); top: calc(100% - 24mm); font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 230pt; line-height: 1; color: #000; }
+
+/* M4 · ref_04 굵은 장절 제목 + 뻗는 가로선, 연회색 바탕 */
+.m4 { background: #e4e4e4; padding: 7mm 9mm 8mm; margin: 6mm 0 7mm; page-break-inside: avoid; }
+.m4-h { display: flex; align-items: center; gap: 5mm; margin-bottom: 4mm; }
+.m4-h .m-ref { font-size: 19pt; white-space: nowrap; }
+.m4-h i { flex: 1; border-top: 1.4pt solid #000; }
+.m4 .v { font-weight: 800; font-size: 12pt; line-height: 1.38; margin: 0 0 1.2mm; text-align: left; }
+.m4 .vn { margin-right: 1.5mm; font-weight: 900; }
+
+/* M5 · ref_05 큰 글자 + 동그라미 세로선 + 오른쪽 본문 (b = 큰 따옴표, j = 세리프 J) */
+.m5 { display: flex; align-items: stretch; margin: 6mm 0 7mm; page-break-inside: avoid; }
+.m5-big { flex: none; width: 27mm; font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 400; text-align: right; padding-right: 3mm; align-self: center; line-height: .8; }
+.m5-line { flex: none; width: 0; border-left: 1px solid #000; position: relative; margin: 0 6mm 0 0; }
+.m5-line::before, .m5-line::after { content: ""; position: absolute; left: -4px; width: 5px; height: 5px; border: 1.2px solid #000; border-radius: 50%; background: #fff; }
+.m5-line::before { top: -6px; } .m5-line::after { bottom: -6px; }
+.m5-t { flex: 1; padding: 1mm 0; }
+.m5 .m-ref { font-size: 11pt; margin: 0 0 2mm; letter-spacing: .05em; }
+.m5 .v { font-weight: 500; font-size: 10.5pt; line-height: 1.65; margin: 0 0 1mm; text-align: left; }
+.m5 .vn { font-weight: 900; margin-right: 1.5mm; }
+
+/* M6 · ref_06 따옴표 + 기울인 굵은 명조 + 사선 + 장절 주소 — 말씀 글줄 122mm(그리드 160mm 중), 사선·주소는 오른쪽 아래 구석 38mm 안에 작게 */
+.m6 { position: relative; margin: 4.5mm 0 6mm; padding: 0 0 3mm; page-break-inside: avoid; }
+.m6-q { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 34pt; line-height: .7; height: 7mm; }
+.m6 .v { font-family: 'Nanum Myeongjo', 'AppleMyungjo', serif; font-weight: 800; font-size: 14.5pt; line-height: 1.42; margin: 0 0 .8mm; width: 122mm; transform: skewX(-9deg); transform-origin: 0 100%; text-align: left; word-break: keep-all; }
+.m6 .vn { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-size: 10pt; margin-right: 1.2mm; }
+.m6-q2 { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 34pt; line-height: .7; margin-top: 3mm; }
+.m6-foot { position: absolute; right: 2.5mm; bottom: -1mm; display: flex; align-items: flex-end; gap: 1.5mm; }
+.m6-foot svg { flex: none; width: 5mm; height: 12mm; }
+.m6-num { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 16pt; line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
+.m6-til { font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-weight: 700; }
+
+/* M7 · ref_07 회색 상자 + 큰 따옴표 + 작은 본문 */
+.m7 { background: #6a6a6a; padding: 6mm 9mm 7mm; margin: 6mm 22mm 7mm; page-break-inside: avoid; }
+.m7-q { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 64pt; line-height: .62; height: 13mm; color: #000; }
+.m7 .v { color: #fff; font-weight: 500; font-size: 10pt; line-height: 1.62; margin: 0 0 .8mm; text-align: left; }
+.m7 .vn { font-weight: 900; margin-right: 1.5mm; }
+.m7 .m-ref { color: #fff; font-size: 8.5pt; margin-top: 3mm; }
+
+/* ── 러닝헤드 + 쪽 번호 (실제 책 쪽 틀) ──
+   왼쪽(짝수) 쪽: 책 이름 왼쪽 정렬 / 오른쪽(홀수) 쪽: 장 이름 오른쪽 정렬. 장 첫 쪽·속표지는 러닝헤드 없음. */
+.rh { position: absolute; top: 12mm; left: 25mm; right: 25mm; font-size: 8pt; font-weight: 700; letter-spacing: .12em; color: #444;
+      border-bottom: .5pt solid #999; padding-bottom: 1.2mm; }
+.rh.odd { text-align: right; } .rh.inv { color: #ccc; border-bottom-color: #666; }
+.folio { position: absolute; bottom: 12mm; left: 0; right: 0; text-align: center; font-size: 12pt; font-weight: 900; }
+/* 드롭캡 — 문단 첫 글자를 감싸기만 한다(글자 그대로) */
+.dc { float: left; font-size: 46pt; line-height: .92; font-weight: 900; margin: 1mm 2.5mm 0 0; }
+.dc-in { font-size: 34pt; line-height: 0; font-weight: 900; vertical-align: -.08em; margin-right: 1mm; }   /* 그림 윤곽 따라 흐르는 쪽용(float 계단과 안 부딪힘) */
+/* 검정 띠 소제목(속표지 다음 장 ref_04) */
+.h2bar h2 { background: #000; color: #fff; border: none; padding: 1.2mm 3mm; font-size: 12pt; }
+.h2bar h2 .hn { background: #fff; color: #000; }
+/* 본문 표 제목 행 — 엔진 CSS(검정 바탕 흰 글씨) 위에 덮어 옅게: 연회색 바탕 + 검정 굵은 글씨 */
+th { background: #d9d9d9; color: #000; font-weight: 800; border-color: #999; }
+th strong, th b { color: #000; }
+/* 구분선 — 레퍼런스에 없는 가로줄(원고의 --- = hr)은 쪽에 그리지 않는다 */
+hr { display: none; }
+</style><title>C2_ch34</title><style></style></head><body><div class="pg"><img src=".claude/skills/textbook-design/assets/catalog/combined-drafts/img/c2_vine.png" style="position:absolute;margin:0;border-radius:0;max-height:none;left:76mm;top:22mm;width:58mm;height:66mm;object-fit:contain"><div class="box " style="position:absolute;left:25mm;top:92mm;width:160mm;height:180mm;overflow:hidden"><div style="text-align:center;margin-bottom:5mm"><div style="font-size:10pt;font-weight:900;letter-spacing:.45em">제34장</div><div style="font-size:21pt;font-weight:900;line-height:1.35;margin:2mm 8mm 0;word-break:keep-all"><span class="nw">기록</span> <span class="nw">습관</span> <span class="nw">순서,</span> <span class="nw">첫걸음</span> <span class="nw">기록</span> <span class="nw">습관</span></div></div><p><span style="float:left;font-size:46pt;line-height:.92;font-weight:900;margin:1mm 2.5mm 0 0">숲</span>이 장에서는 앞에서 다룬 원리를 실제 사례에 적용해 봅니다. 도서관의 분류 번호는 책이 놓일 자리를 알려 주는 주소와 같습니다. 천천히 읽는 습관은 빠르게 읽는 기술보다 오래 남습니다. <strong>질문</strong> <strong>살펴보기</strong>천천히 읽는 습관은 빠르게 읽는 기술보다 오래 남습니다. 강의를 들은 날 저녁에 다시 한 번 정리하면 기억이 훨씬 단단해집니다.</p><p>생각의 틀 <strong>자료</strong>처음에는 어렵게 느껴져도 기본 개념 몇 가지만 잡으면 나머지는 따라옵니다. 여러 자료를 나란히 놓고 보면 공통점과 차이점이 저절로 보입니다. 작은 습관 하나가 한 해의 공부 방향을 바꾸기도 합니다.</p><p>이야기의 순서를 바꾸어 보면 원래 순서가 왜 필요했는지 깨닫게 됩니다. 마지막으로, 배운 내용을 다른 사람에게 설명해 보는 것이 가장 좋은 복습입니다. <strong>첫걸음</strong> <strong>노트</strong> <strong>노트</strong>한 장을 마칠 때마다 핵심 문장을 한 줄로 적어 두면 전체 흐름이 보입니다.</p><hr/><h2 id="sec-1"><span class="hn">1</span>처음 읽을 때 보는 것</h2><p>그래서 이 단원은 개념을 먼저 세우고 예시를 나중에 붙이는 순서로 짰습니다. 앞 장의 내용을 떠올리며 읽으면 이번 장이 왜 이 자리에 있는지 알게 됩니다.</p><blockquote>
+<p>“천천히 읽는 습관은 빠르게 읽는 기술보다 오래 남습니다. 강의를 들은 날 저녁에 다시 한 번 정리하면 기억이 훨씬 단단해집니다. <em class="ref">책A 13쪽</em></p>
+</blockquote></div><div class="folio" style="color:#000">302</div></div></body></html>

@@ -1,0 +1,64 @@
+{
+ "_설명": "뒷날개 「함께 보면 좋은 책」 카탈로그. order 순서대로 자기 책을 빼고 앞에서 6권을 넣는다. hook=검은 글(그 책 전용), desc=회색 글(그 책 목차에서만). thumb은 workdir 기준 경로.",
+ "publisher": "{{출판사}}",
+ "order": [
+  "책A",
+  "책B",
+  "책C",
+  "책D",
+  "책E",
+  "책F",
+  "책G"
+ ],
+ "books": {
+  "책A": {
+   "title": "견본 책 A",
+   "sub": null,
+   "thumb": "art/thumbs/booka-spread.png",
+   "hook": "이 책 전용 검은 글 첫 줄,<br>둘째 줄",
+   "desc": "그 책 목차에서만 뽑은 회색 소개 문장이 이 자리에 들어갑니다. 한두 문장으로 씁니다."
+  },
+  "책B": {
+   "title": "견본 책 B",
+   "sub": null,
+   "thumb": "art/thumbs/bookb-spread.png",
+   "hook": "이 책 전용 검은 글 첫 줄,<br>둘째 줄",
+   "desc": "그 책 목차에서만 뽑은 회색 소개 문장이 이 자리에 들어갑니다. 한두 문장으로 씁니다."
+  },
+  "책C": {
+   "title": "견본 책 C",
+   "sub": null,
+   "thumb": "art/thumbs/bookc-spread.png",
+   "hook": "이 책 전용 검은 글 첫 줄,<br>둘째 줄",
+   "desc": "그 책 목차에서만 뽑은 회색 소개 문장이 이 자리에 들어갑니다. 한두 문장으로 씁니다."
+  },
+  "책D": {
+   "title": "견본 책 D",
+   "sub": null,
+   "thumb": "art/thumbs/bookd-spread.png",
+   "hook": "이 책 전용 검은 글 첫 줄,<br>둘째 줄",
+   "desc": "그 책 목차에서만 뽑은 회색 소개 문장이 이 자리에 들어갑니다. 한두 문장으로 씁니다."
+  },
+  "책E": {
+   "title": "견본 책 E",
+   "sub": null,
+   "thumb": "art/thumbs/booke-spread.png",
+   "hook": "이 책 전용 검은 글 첫 줄,<br>둘째 줄",
+   "desc": "그 책 목차에서만 뽑은 회색 소개 문장이 이 자리에 들어갑니다. 한두 문장으로 씁니다."
+  },
+  "책F": {
+   "title": "견본 책 F",
+   "sub": "(시리즈 2권)",
+   "thumb": "art/thumbs/bookf-spread.png",
+   "hook": "이 책 전용 검은 글 첫 줄,<br>둘째 줄",
+   "desc": "그 책 목차에서만 뽑은 회색 소개 문장이 이 자리에 들어갑니다. 한두 문장으로 씁니다."
+  },
+  "책G": {
+   "title": "견본 책 G",
+   "sub": "(시리즈 3권)",
+   "thumb": "art/thumbs/bookg-spread.png",
+   "hook": "이 책 전용 검은 글 첫 줄,<br>둘째 줄",
+   "desc": "그 책 목차에서만 뽑은 회색 소개 문장이 이 자리에 들어갑니다. 한두 문장으로 씁니다."
+  }
+ }
+}

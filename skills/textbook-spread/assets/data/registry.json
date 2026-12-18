@@ -1,0 +1,136 @@
+{
+ "_설명": "책마다 그림(symbol)·강조색(accent)이 겹치지 않게 하는 등록부. status=확정(펼침면 승인) / 예약(아직 펼침면 없음, 만들 때 이 값으로 시작). 새 책은 여기 먼저 등록하고 build.py가 겹침을 검사한다. status=견본은 엔진에 든 예시라 겹침 검사에서 뺀다. 내 책을 등록하면 그 책끼리만 검사한다.",
+ "min_color_dist": 0.15,
+ "books": {
+  "책A": {
+   "symbol": "keychain",
+   "accent": "#3b8f3a",
+   "status": "견본"
+  },
+  "책B": {
+   "symbol": "clock",
+   "accent": "#8a3a58",
+   "status": "견본"
+  },
+  "책C": {
+   "symbol": "robe",
+   "accent": "#a8922a",
+   "status": "견본"
+  },
+  "책D": {
+   "symbol": "roads",
+   "accent": "#46647f",
+   "status": "견본"
+  },
+  "책E": {
+   "symbol": "ajar",
+   "accent": "#5a3d8a",
+   "status": "견본"
+  },
+  "책F": {
+   "symbol": "human",
+   "accent": "#b04a2a",
+   "status": "견본"
+  },
+  "책G": {
+   "symbol": "tree",
+   "accent": "#2a7a6e",
+   "status": "견본"
+  },
+  "책H": {
+   "symbol": "tablets",
+   "accent": "#6b5e4f",
+   "status": "견본"
+  },
+  "책I": {
+   "symbol": "wineskin",
+   "accent": "#1f3a68",
+   "status": "견본"
+  },
+  "책J": {
+   "symbol": "tomb",
+   "accent": "#3d85c6",
+   "status": "견본"
+  },
+  "책K": {
+   "symbol": "jar",
+   "accent": "#7a2f7a",
+   "status": "견본"
+  },
+  "책L": {
+   "symbol": "alphaomega",
+   "accent": "#c25a8a",
+   "status": "견본"
+  },
+  "책M": {
+   "symbol": "uturn",
+   "accent": "#4a5d23",
+   "status": "견본"
+  },
+  "책N": {
+   "symbol": "jordan",
+   "accent": "#0e7c8c",
+   "status": "견본"
+  },
+  "책O": {
+   "symbol": "moon",
+   "accent": "#b8860b",
+   "status": "견본"
+  },
+  "책P": {
+   "symbol": "trumpet",
+   "accent": "#7d3c1f",
+   "status": "견본"
+  },
+  "책Q": {
+   "symbol": "chalice",
+   "accent": "#940a28",
+   "status": "견본"
+  },
+  "책R": {
+   "symbol": "wheat",
+   "accent": "#76a336",
+   "status": "견본"
+  },
+  "책S": {
+   "symbol": "lampstands",
+   "accent": "#4416a0",
+   "status": "견본"
+  },
+  "책T": {
+   "symbol": "hourglass",
+   "accent": "#a56c59",
+   "status": "견본"
+  },
+  "책U": {
+   "symbol": "figleaf",
+   "accent": "#39ac85",
+   "status": "견본"
+  },
+  "책V": {
+   "symbol": "talents",
+   "accent": "#503d2b",
+   "status": "견본"
+  },
+  "책W": {
+   "symbol": "crown",
+   "accent": "#2b5797",
+   "status": "견본"
+  },
+  "책X": {
+   "symbol": "scales",
+   "accent": "#148e2c",
+   "status": "견본"
+  },
+  "책Y": {
+   "symbol": "fish",
+   "accent": "#0b81d5",
+   "status": "견본"
+  },
+  "책Z": {
+   "symbol": "blooddrop",
+   "accent": "#d80a14",
+   "status": "견본"
+  }
+ }
+}

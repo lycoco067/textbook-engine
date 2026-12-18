@@ -1,0 +1,3 @@
+# 정본 락: 여기 적은 책의 claudedocs/<책>/chapters/*.md 수정을 막는다(hooks/canon_lock.sh).
+# 완성한 책을 한 줄에 하나씩 적는다. 용어집·원어집·말투사전을 만들 때 기준 책이 된다.
+# 해제: 줄을 지우고 chmod u+w claudedocs/<책>/chapters/*.md

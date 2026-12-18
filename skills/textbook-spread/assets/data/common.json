@@ -1,0 +1,15 @@
+{
+ "front_top": [
+  "앞표지 맨 위 문구 첫 줄",
+  "앞표지 맨 위 문구 둘째 줄"
+ ],
+ "author": "{{저자}}",
+ "author_title": "{{소속}} {{직함}}",
+ "publisher": "{{출판사}}",
+ "list_title": "이 책에 수록된 내용",
+ "front_badges": [
+  "<span>배지 문구<br>첫째<br>견본</span>",
+  "<span style=\"font-size:22px;line-height:1.3\">배지 문구<br><b style=\"font-size:34px\">숫자!</b></span>",
+  "<span style=\"font-size:21px;line-height:1.35\">배지<br>문구<br>셋째<br>견본</span>"
+ ]
+}

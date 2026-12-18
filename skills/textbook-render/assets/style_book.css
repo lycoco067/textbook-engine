@@ -1,0 +1,370 @@
+/* 지면 규격 — 고정. 첫 실물 판(331쪽)에서 확정됐다.
+   머리말(위 가운데) 옅은 회색 9pt / 쪽번호(아래 가운데) 검정 볼드 10.5pt.
+   ⚠️ 쪽번호를 회색 얇은 글씨로 되돌리지 않는다. 종이로 넘길 때 안 보인다.
+   ⚠️ `content` 문구는 책마다 이 줄만 고친다(예: "책 제목 교재"). render_chapter.sh 가
+      장 단독본 머리말을 여기서 그대로 읽어 쓰므로 두 곳에 적지 않는다. */
+@page {
+  size: A4;
+  margin: 2.5cm;
+  @top-center {
+    content: "교재";
+    font-size: 9pt;
+    color: #9aa0a6;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+}
+@page :first {
+  margin: 0;
+  /* 통합본 첫 면은 표지 자리다 — 여백 0, 머리말·쪽번호 없음.
+     쪽번호 시작값(counter-reset: page N)은 render_book.sh 가 앞부속·목차 지면 수를
+     실측해 임시 CSS 로 주입한다. 여기에 박으면 앞 지면이 늘 때 어긋난다.
+     주의 — counter-reset 은 body 에 걸면 먹지 않는다. @page 에 걸어야 한다.
+     장 단독 렌더는 첫 면이 곧 본문이므로 render_chapter.sh 가 이 세 줄을 되돌린다. */
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+body {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-size: 11pt;
+  line-height: 1.8;
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: 24pt;
+  margin-top: 0;
+  border-bottom: 3px solid #c9a962;
+  padding-bottom: 0.5em;
+  color: #1a1a1a;
+}
+
+h2 {
+  font-size: 16pt;
+  margin-top: 1.5em;
+  color: #1a1a1a;
+  border-left: 4px solid #c9a962;
+  padding-left: 0.5em;
+}
+
+h3 {
+  font-size: 13pt;
+  margin-top: 1.2em;
+  color: #333;
+}
+
+h4 {
+  font-size: 11pt;
+  margin-top: 1em;
+  color: #444;
+}
+
+blockquote {
+  border-left: 4px solid #c9a962;
+  padding-left: 1em;
+  margin-left: 0;
+  margin-right: 0;
+  color: #555;
+  font-style: italic;
+  background: #fafafa;
+  padding: 0.5em 1em;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+  font-size: 10pt;
+}
+
+th, td {
+  border: 1px solid #e3e6ea;
+  padding: 0.55em 0.8em;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #243b53;
+  color: #ffffff;
+  font-weight: 600;
+  border-color: #243b53;
+}
+
+tr:nth-child(even) {
+  background: #fafafa;
+}
+
+code {
+  background: #f4f4f4;
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-size: 0.9em;
+  font-family: "SF Mono", "Monaco", monospace;
+}
+
+pre {
+  background: #2d2d2d;
+  color: #f8f8f2;
+  padding: 1em;
+  border-radius: 5px;
+  overflow-x: auto;
+  font-size: 9pt;
+  line-height: 1.5;
+}
+
+pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+ul, ol {
+  margin: 0.5em 0;
+  padding-left: 1.5em;
+}
+
+li {
+  margin: 0.3em 0;
+}
+
+/* 체크박스 리스트 스타일 (학습 목표용) */
+ul.task-list,
+ul:has(> li > input[type="checkbox"]) {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.task-list > li,
+ul:has(> li > input[type="checkbox"]) > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5em;
+  margin: 0.8em 0;
+  padding-left: 2em;
+  text-indent: 0;
+}
+
+/* 체크박스 스타일 */
+input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1em;
+  height: 1em;
+  border: 2px solid #c9a962;
+  border-radius: 3px;
+  background: white;
+  margin: 0.15em 0.5em 0 0;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+}
+
+input[type="checkbox"]:checked {
+  background: #c9a962;
+}
+
+/* 목차 */
+.toc-wrap {
+  margin: 3em 4em;
+}
+.toc-wrap p {
+  margin: 0.55em 0;
+  padding: 0.1em 0;
+  line-height: 1.6;
+}
+
+/* 학습 목표 박스 (명시적 class로만 적용 — 일반 목록 오염 방지) */
+.objectives ul { list-style: none; padding-left: 0; }
+.objectives ul > li {
+  position: relative;
+  padding-left: 1.8em;
+  margin: 0.7em 0;
+}
+.objectives ul > li::before {
+  content: "☐";
+  position: absolute;
+  left: 0;
+  color: #c9a962;
+  font-size: 1.1em;
+}
+
+/* 본문 이미지(다이어그램) */
+img {
+  display: block;
+  max-width: 100%;
+  max-height: 23cm;        /* 한 페이지 안에 들어오게(세로 넘침·잘림 방지) */
+  margin: 1.2em auto;
+  border-radius: 8px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 2em 0;
+}
+
+strong {
+  color: #1a1a1a;
+}
+
+p {
+  margin: 0.8em 0;
+  text-align: justify;
+}
+
+a {
+  color: #c9a962;
+  text-decoration: none;
+}
+
+/* 형광펜 — 성경 본문/핵심어 강조 */
+mark {
+  background: #ffe98a;
+  color: inherit;
+  padding: 0.02em 0.14em;
+  border-radius: 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* ── 표지 (book cover) ── */
+.textbook-cover {
+  background: #3a1208;
+  width: 210mm;
+  height: 297mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  page-break-after: always;
+  padding: 2.8cm 2cm 2.4cm;
+  box-sizing: border-box;
+}
+.textbook-cover .cover-eng {
+  font-size: 7.5pt;
+  letter-spacing: 0.28em;
+  color: #c9a962;
+  font-weight: 400;
+  text-transform: uppercase;
+  width: 100%;
+}
+.textbook-cover .cover-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.textbook-cover .cover-emblem {
+  width: 110px;
+  height: 110px;
+  margin: 1.4em 0 0;
+}
+.textbook-cover .cover-mid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.textbook-cover .cover-title {
+  font-family: "Noto Serif KR", serif;
+  font-size: 72pt;
+  font-weight: 900;
+  color: #f5ede0;
+  letter-spacing: 0.2em;
+  line-height: 1.05;
+  margin: 0;
+}
+.textbook-cover .cover-badge {
+  display: inline-block;
+  background: #c9a962;
+  color: #2c1208;
+  font-family: "Noto Serif KR", serif;
+  font-size: 13pt;
+  font-weight: 700;
+  letter-spacing: 0.5em;
+  padding: 0.28em 1.6em;
+  margin-top: 1em;
+}
+.textbook-cover .cover-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  border-top: 1px solid rgba(201,169,98,0.35);
+  padding-top: 1.4em;
+}
+.textbook-cover .cover-inst {
+  font-family: "Noto Serif KR", serif;
+  font-size: 17pt;
+  color: #f5ede0;
+  letter-spacing: 0.22em;
+  font-weight: 600;
+  margin-bottom: 0.7em;
+}
+.textbook-cover .cover-desc {
+  font-size: 9.5pt;
+  color: #c9a962;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+}
+.textbook-cover .cover-foot {
+  margin-top: 0.8em;
+  font-size: 8.5pt;
+  color: rgba(245,237,224,0.4);
+  letter-spacing: 0.18em;
+}
+
+/* ── 부 간지 (render_book.sh 가 삽입) ───────────────── */
+.partdiv {
+  page-break-before: always;
+  page-break-after: always;
+  /* 간지는 표지·목차와 같은 세리프 계열로 둔다. 본문(고딕)과 결이 다른 표제 지면이다. */
+  font-family: "Noto Serif KR", serif;
+  height: 24cm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.partdiv .pd-no {
+  font-size: 12pt;
+  font-weight: 700;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+  color: #9d4b3b;
+}
+.partdiv .pd-title {
+  font-size: 28pt;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #1c150f;
+  margin-top: 0.5em;
+  line-height: 1.3;
+}
+.partdiv .pd-rule {
+  width: 32%;
+  border-top: 1px solid #c9a962;
+  margin: 1.1em 0 0.9em;
+}
+.partdiv .pd-sub {
+  font-size: 12pt;
+  letter-spacing: 0.18em;
+  color: #5a4a3c;
+}
+
+/* ── 부 예고 속표지 (부 끝 장 맨 뒤, 한 쪽 전체) ───────── */
+.partnext .pd-sub {
+  max-width: 68%;
+  font-size: 11.5pt;
+  letter-spacing: 0;
+  line-height: 2;
+  word-break: keep-all;
+}

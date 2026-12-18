@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1202" viewBox="0 0 960 1202">
+<rect x="4" y="4" width="952" height="1194" fill="#ffffff" stroke="#444444" stroke-width="8"/>
+<defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#333333"/></marker></defs>
+<g font-family="'Apple SD Gothic Neo',sans-serif" font-weight="700">
+<path d="M0,0 L108,0" transform="translate(330.0,242.0) rotate(90.00)" fill="none" stroke="#333333" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M0,0 L108,0" transform="translate(330.0,542.0) rotate(90.00)" fill="none" stroke="#333333" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M0,0 L108,0" transform="translate(330.0,842.0) rotate(90.00)" fill="none" stroke="#333333" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<circle cx="330" cy="150" r="92" fill="#ffffff" stroke="#000000" stroke-width="4"/>
+<text x="330" y="114" font-size="20" fill="#666666" text-anchor="middle">726</text>
+<text x="330" y="158" font-size="34" fill="#000000" text-anchor="middle">하르파조</text>
+<text x="330" y="194" font-size="22" fill="#333333" text-anchor="middle">ἁρπάζω</text>
+<text x="462" y="161" font-size="30" fill="#000000">취하다, 잡아채다, 끌려가다</text>
+<circle cx="330" cy="450" r="92" fill="#ffffff" stroke="#000000" stroke-width="4"/>
+<text x="330" y="414" font-size="20" fill="#666666" text-anchor="middle">138</text>
+<text x="330" y="458" font-size="24" fill="#000000" text-anchor="middle">하이레오마이</text>
+<text x="330" y="494" font-size="22" fill="#333333" text-anchor="middle">αἱρέομαι</text>
+<text x="462" y="461" font-size="30" fill="#000000">자격으로 취하다, 택하다</text>
+<circle cx="330" cy="750" r="92" fill="#ffffff" stroke="#000000" stroke-width="4"/>
+<text x="330" y="714" font-size="20" fill="#666666" text-anchor="middle">142</text>
+<text x="330" y="758" font-size="34" fill="#000000" text-anchor="middle">아이로</text>
+<text x="330" y="794" font-size="22" fill="#333333" text-anchor="middle">αἴρω</text>
+<text x="462" y="761" font-size="30" fill="#000000">집어올리다, 들어올리다</text>
+<circle cx="330" cy="1050" r="92" fill="#ffffff" stroke="#000000" stroke-width="4"/>
+<text x="330" y="1014" font-size="20" fill="#666666" text-anchor="middle">히 5375</text>
+<text x="330" y="1058" font-size="34" fill="#000000" text-anchor="middle">나사</text>
+<text x="330" y="1094" font-size="22" fill="#333333" text-anchor="middle">נָשָׂא</text>
+<text x="462" y="1061" font-size="30" fill="#000000">들어올리다, 쳐들다, 손들다</text>
+</g></svg>

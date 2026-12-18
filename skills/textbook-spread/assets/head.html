@@ -1,0 +1,49 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>{{TITLE}} 펼침면</title>
+<style>
+@font-face{font-family:MaruBuri;font-weight:300;src:url(fonts/MaruBuri-Light.woff2)}
+@font-face{font-family:MaruBuri;font-weight:400;src:url(fonts/MaruBuri-Regular.woff2)}
+@font-face{font-family:MaruBuri;font-weight:600;src:url(fonts/MaruBuri-SemiBold.woff2)}
+@font-face{font-family:Eulyoo;font-weight:400;src:url(fonts/Eulyoo1945-Regular.woff)}
+@font-face{font-family:Eulyoo;font-weight:600;src:url(fonts/Eulyoo1945-SemiBold.woff)}
+@font-face{font-family:Hahmlet;font-weight:300;src:url(fonts/Hahmlet-Light.woff2)}
+@font-face{font-family:Hahmlet;font-weight:700;src:url(fonts/Hahmlet-Bold.woff2)}
+@font-face{font-family:SCoreDream;font-weight:100;src:url(fonts/S-CoreDream-1Thin.woff)}
+@font-face{font-family:SCoreDream;font-weight:200;src:url(fonts/S-CoreDream-2ExtraLight.woff)}
+@font-face{font-family:SCoreDream;font-weight:700;src:url(fonts/S-CoreDream-6Bold.woff)}
+@font-face{font-family:GraceSerif;font-weight:400;src:url(fonts/GraceSerif-Regular.woff2)}
+@font-face{font-family:GraceSerif;font-weight:700;src:url(fonts/GraceSerif-Bold.woff2)}
+@font-face{font-family:Paperlogy;font-weight:900;src:url(fonts/Paperlogy-9Black.woff2)}
+@font-face{font-family:Paperlogy;font-weight:200;src:url(fonts/Paperlogy-2ExtraLight.woff2)}
+@font-face{font-family:KimjungchulMyungjo;font-weight:400;src:url(fonts/KimjungchulMyungjo-Regular.woff2)}
+@font-face{font-family:KimjungchulMyungjo;font-weight:700 900;src:url(fonts/KimjungchulMyungjo-Bold.woff2)}
+@font-face{font-family:KMU80;font-weight:400 900;src:url(fonts/KMU80SungkokSerif.woff2)}
+@font-face{font-family:ChosunMyungjo;font-weight:400 900;src:url(fonts/Chosunilbo_myungjo.woff)}
+@font-face{font-family:NotoSansKR;font-weight:100 900;src:url(fonts/NotoSansKR-VF.ttf)}
+
+body{margin:0;background:#ddd}
+.cover{position:relative;width:1000px;height:1500px;overflow:hidden;flex:none;color:#161616}
+.abs{position:absolute}
+.c{text-align:center}
+.vt{writing-mode:vertical-rl;text-orientation:upright;white-space:nowrap}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.16;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .25  0 0 0 0 .2  0 0 0 .9 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+svg{display:block}
+
+html,body{margin:0}
+#sp{position:relative;width:3750px;height:1818px;background:#fbfaf6;overflow:hidden}
+.zone{position:absolute;top:0;height:1818px}
+.guide{position:absolute;top:0;height:1818px;border-left:2px dashed #e0245e;display:none}
+.glab{position:absolute;top:6px;font:700 22px NotoSansKR;color:#e0245e;display:none}
+body.g .guide,body.g .glab{display:block}
+/* 뒷날개 약력 */
+.bio h4{margin:0 0 40px;font:900 56px NotoSansKR;letter-spacing:.3em;padding-bottom:22px;border-bottom:4px solid #151515}
+.bio li{list-style:none;font:700 33px/1.5 NotoSansKR;padding:15px 0 15px 26px;position:relative;color:#1b1b1b;word-break:keep-all}
+.bio li::before{content:"-";position:absolute;left:0}
+.yt div{display:flex;align-items:center;font:800 36px NotoSansKR;margin-top:22px}
+.bl li{font-size:26px;line-height:1.35;padding:7px 0 7px 24px}.bl li.yl{display:flex;align-items:center;font-weight:800;padding-left:24px}.bl li.yl::before{content:"-";position:absolute;left:0}.bl li.yl svg{height:22px;width:auto;margin:0 0 0 8px;flex:none}
+.se{display:flex;gap:18px;align-items:flex-start;margin-bottom:24px}.se img{display:block;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.25);border:1px solid #bbb}.st .tt{font:800 25px/1.3 NotoSansKR;color:#3b8f3a;margin-bottom:4px;word-break:keep-all}.st .hk{font:800 22px/1.35 NotoSansKR;color:#151515;margin-bottom:6px;word-break:keep-all}.st .sd{font:400 18px/1.5 NotoSansKR;color:#555;word-break:keep-all;margin-bottom:6px}.st .ss{font:500 16px NotoSansKR;color:#999;text-align:right}
+.fl-list{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding-top:24px}.fl-list .se{margin-bottom:0;gap:22px}.fl-list .se img{width:150px}.fl-list .st{flex:1;min-width:0}.fl-list .st .tt{font:800 28px/1.3 NotoSansKR}.fl-list .st .hk{font:800 20px/1.4 NotoSansKR;margin-bottom:8px}.fl-list .st .sd{font:400 18px/1.6 NotoSansKR;text-align:left;letter-spacing:0}.fl-list .st .ss{font:500 16px NotoSansKR}.fl-list .pp{display:block;font:500 16px/1.4 NotoSansKR;color:#555;margin-top:3px}
+.yt svg{height:40px;width:auto;margin-right:16px;flex:none}
+.sched li{list-style:none;font:600 36px/1.7 NotoSansKR;padding-left:26px;position:relative;color:#222;margin-bottom:10px}
+.sched li::before{content:"•";position:absolute;left:0}
+</style></head><body>

@@ -1,0 +1,114 @@
+[
+ {
+  "row": 1,
+  "ref": "ref_01",
+  "file": "row1_quote/M1_ch47.png",
+  "pdf": "row1_quote/M1_ch47.pdf",
+  "ch": 47,
+  "part": 6,
+  "title": "도마는 믿음 없는 자가 아니라 최고의 고백자다",
+  "desc": "거대한 따옴표 + 가는 큰 글씨 + 그림(카라바조 「의심하는 도마」)",
+  "pos": "본문 8번째 소제목",
+  "folio": [
+   432
+  ]
+ },
+ {
+  "row": 1,
+  "ref": "ref_02",
+  "file": "row1_quote/M2_ch16.png",
+  "pdf": "row1_quote/M2_ch16.pdf",
+  "ch": 16,
+  "part": 3,
+  "title": "여덟 가지 절기를 알아야 상반된 말씀이 풀린다",
+  "desc": "위아래 굵은 줄 + 꽉 찬 굵은 글씨",
+  "pos": "본문 2번째 소제목",
+  "folio": [
+   144
+  ]
+ },
+ {
+  "row": 1,
+  "ref": "ref_03",
+  "file": "row1_quote/M3_ch24.png",
+  "pdf": "row1_quote/M3_ch24.pdf",
+  "ch": 24,
+  "part": 4,
+  "title": "율법과 복음이 충돌하면 분쟁이 일어난다",
+  "desc": "검정 상자 흰 글씨 + 아래로 흘러내리는 따옴표",
+  "pos": "본문 3번째 소제목",
+  "folio": [
+   215
+  ]
+ },
+ {
+  "row": 1,
+  "ref": "ref_04",
+  "file": "row1_quote/M4_ch36.png",
+  "pdf": "row1_quote/M4_ch36.pdf",
+  "ch": 36,
+  "part": 5,
+  "title": "율법만 붙든 지도자들이 실족시킨다",
+  "desc": "굵은 장절 제목 + 뻗는 가로선, 연회색 바탕",
+  "pos": "본문 2번째 소제목",
+  "folio": [
+   321
+  ]
+ },
+ {
+  "row": 1,
+  "ref": "ref_05",
+  "file": "row1_quote/M5b_ch1.png",
+  "pdf": "row1_quote/M5b_ch1.pdf",
+  "ch": 1,
+  "part": 1,
+  "title": "자기 백성이 영접지 아니한 빛과 삼위일체",
+  "desc": "b · 큰 따옴표 + 동그라미 세로선 (선호안)",
+  "pos": "본문 3번째 소제목",
+  "folio": [
+   3
+  ]
+ },
+ {
+  "row": 1,
+  "ref": "ref_05",
+  "file": "row1_quote/M5j_ch38.png",
+  "pdf": "row1_quote/M5j_ch38.pdf",
+  "ch": 38,
+  "part": 5,
+  "title": "아는 것과 믿는 것이 하나여야 한다",
+  "desc": "j · 세리프 J + 동그라미 세로선",
+  "pos": "본문 3번째 소제목",
+  "folio": [
+   340
+  ]
+ },
+ {
+  "row": 1,
+  "ref": "ref_06",
+  "file": "row1_quote/M6_ch8.png",
+  "pdf": "row1_quote/M6_ch8.pdf",
+  "ch": 8,
+  "part": 2,
+  "title": "다섯 남편은 구약의 나라들, 일곱째 남편은 예수",
+  "desc": "따옴표 + 기울인 굵은 명조 + 사선 + 큰 절 숫자",
+  "pos": "본문 6번째 소제목",
+  "folio": [
+   74
+  ]
+ },
+ {
+  "row": 1,
+  "ref": "ref_07",
+  "file": "row1_quote/M7_ch44.png",
+  "pdf": "row1_quote/M7_ch44.pdf",
+  "ch": 44,
+  "part": 6,
+  "title": "다 이루었다, 영원 구원은 이루고 영혼·육체 구원은 남기셨다",
+  "desc": "회색 상자 + 큰 따옴표 + 작은 본문",
+  "pos": "본문 5번째 소제목",
+  "folio": [
+   400
+  ]
+ }
+]

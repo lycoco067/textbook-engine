@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>책소스풀</title>
+<style>
+:root{--bg:#faf8f3;--fg:#1a1a1a;--mute:#8a8578;--line:#e6e1d4;--chip:#fff;--on:#1a1a1a;--on-fg:#fff;--gold:#b8944a}
+@media (prefers-color-scheme:dark){:root{--bg:#161512;--fg:#eee9dc;--mute:#9a9484;--line:#2c2a24;--chip:#1f1d19;--on:#eee9dc;--on-fg:#161512;--gold:#d4bc7d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 Pretendard,-apple-system,"Noto Sans KR",sans-serif}
+header{position:sticky;top:0;background:var(--bg);padding:16px 16px 10px;border-bottom:1px solid var(--line);z-index:1}
+h1{margin:0 0 10px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;padding:4px 12px;font:inherit;cursor:pointer}
+.chip b{font-weight:500;color:var(--mute);margin-left:4px}
+.chip.on{background:var(--on);color:var(--on-fg);border-color:var(--on)}
+.chip.on b{color:inherit;opacity:.7}
+.chips.sub{margin-top:8px;padding-left:12px;border-left:2px solid var(--line)}
+.chips .grp{color:var(--mute);align-self:center;margin-right:2px}
+.chips .br{flex-basis:100%;height:0}
+.chips .row{flex-basis:100%;display:flex;gap:6px;align-items:flex-start}
+.chips .row .wrap{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.chips .row .grp{padding-top:5px;align-self:flex-start}
+.chips .row .grp{width:64px;flex-shrink:0}
+.chips .tog{flex-basis:100%;text-align:left;border:0;background:none;color:var(--mute);font:inherit;padding:6px 0 2px;cursor:pointer}
+main{padding:0 16px 40px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th:nth-child(1){width:104px}th:nth-child(2){width:48px}th:nth-child(4){width:150px}th:nth-child(5){width:92px}th:nth-child(6){width:190px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--mute);font-size:12px}
+tr.sep td{padding:0;border-bottom:2px solid var(--mute)}
+td.k{white-space:nowrap;color:var(--mute);font-size:12px}
+td.cd{font-size:12px;overflow-wrap:anywhere}
+#q{margin-top:8px;width:100%;max-width:320px;border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:6px;padding:5px 10px;font:inherit}
+td.m{color:var(--mute);white-space:nowrap}
+td.bk{color:var(--gold);font-size:12px}
+.n{color:var(--gold);margin-left:4px}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+.cf[hidden]{display:none}
+.cf{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:12px}
+.cf h2{font-size:13px;font-weight:500;color:var(--mute);margin:0 0 4px}
+.cf td.c{width:64px;color:var(--mute);white-space:nowrap}
+@media (max-width:640px){.cf{grid-template-columns:1fr}}
+.empty{padding:40px 0;color:var(--mute)}
+@media (max-width:640px){td.m,th.m{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>책소스풀</h1>
+  <div class="chips" id="groups"></div>
+  <div class="chips sub" id="chips"></div>
+  <input id="q" type="search" placeholder="코드·제목 검색 (V172, R-r055)">
+</header>
+<main><div class="cf" id="cf" hidden></div><table id="main"><thead><tr><th>코드</th><th>종류</th><th>제목</th><th class="m">길이·본문</th><th class="m">날짜</th><th>책</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty" hidden></div></main>
+<script>
+const DATA = /*DATA*/;
+const S = DATA.sources;
+const T = DATA.titles.map(t=>({kind:"제목", title:t.title, length:t.group, date:"", books:[], n:0, ref:"", todo:t.todo}));
+const U = (DATA.subtitles||[]).map(t=>({kind:"소제목", title:t.title, length:t.group, date:"", books:[], n:0, ref:""}));
+const N = (DATA.newTitles||[]).map(t=>({kind:"제목", title:t.title, length:t.group, date:"", books:[], n:0, ref:""}));
+const NG = [...new Set(N.map(t=>t.length))];
+const UG = [...new Set(U.map(t=>t.length))];
+const CF = DATA.confirmed||{};
+const C = ["녹음","영상"].flatMap(k=>(CF[k]||[]).map(c=>({kind:k, title:c.title, length:c.n+"편"})));
+const tops = [
+  {id:"all", label:"all", rows:()=>S},
+  {id:"pending", label:"미정", rows:()=>S.filter(s=>s.n===0)},
+  {id:"titles", label:"제목풀", rows:()=>T, subs:DATA.titleGroups},
+  {id:"newtitles", label:"새 제목풀", rows:()=>N, subs:NG},
+  {id:"subtitles", label:"소제목풀", rows:()=>U, subs:UG},
+  {id:"confirmed", label:"확정", rows:()=>C},
+  {id:"plan", label:"예정", rows:()=>S.filter(s=>s.plan), subs:DATA.plans},
+  {id:"books", label:"책들", rows:()=>S.filter(s=>s.n>0), subs:DATA.books}
+];
+const subRows = b => tab==="titles" ? T.filter(t=>t.length===b) : tab==="subtitles" ? U.filter(t=>t.length===b) : tab==="newtitles" ? N.filter(t=>t.length===b) : tab==="plan" ? S.filter(s=>s.plan===b) : S.filter(s=>s.books.includes(b));
+let tab = "all", sub = null, open = null;
+try{const o = localStorage.getItem("pool-open"); if(o!==null) open = o==="1"}catch(e){}
+try{tab = localStorage.getItem("pool-top") || "all"; sub = localStorage.getItem("pool-sub") || null}catch(e){}
+if(!tops.some(c=>c.id===tab)) tab = "all";
+if(!(tops.find(c=>c.id===tab).subs||[]).includes(sub)) sub = null;
+const save = () => {try{localStorage.setItem("pool-top",tab); localStorage.setItem("pool-sub",sub||"")}catch(e){}};
+
+function el(tag, cls, text){const e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e}
+function chip(label, count, on, fn, no){
+  const b = el("button","chip"+(on?" on":""),(no ? no+". " : "")+label);
+  b.appendChild(el("b",null,count));
+  b.onclick = fn;
+  return b;
+}
+
+function drawChips(){
+  const box = document.getElementById("groups"); box.replaceChildren();
+  tops.forEach(c=>box.appendChild(chip(c.label, c.rows().length, c.id===tab, ()=>{tab=c.id; sub=null; save(); draw()})));
+  const sb = document.getElementById("chips"); sb.replaceChildren();
+  const cur = tops.find(c=>c.id===tab);
+  sb.hidden = !cur.subs;
+  const mk = (b, no, text)=>{const c = chip(text||b, subRows(b).length, b===sub, ()=>{sub = sub===b ? null : b; save(); draw()}, no); return c};
+  const subChip = (b, no)=>sb.appendChild(mk(b, no));
+  if(tab==="books" && DATA.bookGroups){
+    // 한 줄 = 이름표 + 칩. 편성후보부터는 접고 펴는 버튼 아래로 숨긴다(2026-12-02)
+    const G = DATA.bookGroups, rows = [];
+    const strip = b=>b.replace(/^(증보|중복)·/, "");
+    rows.push(["확정", (G["확정"]||[]).map((b,j)=>mk(b, j+1))]);
+    rows.push(["편성중", (G["편성중"]||[]).map(b=>mk(b))]);
+    const cand = G["편성후보"]||[], dup = G["중복"]||[];
+    // 종류는 편성후보(새 책)·중복 둘만(2026-12-02). 소꼭지가 하나라도 다르면 편성중 책이나 편성후보로 간다
+    const hid = [
+      ["편성후보", cand.map(b=>mk(b))],
+      ["중복", dup.map(b=>mk(b, 0, strip(b)))]
+    ].filter(r=>r[1].length);
+    if(open==null) open = [...cand, ...dup].includes(sub);
+    const line = (label, chips)=>{const r = el("div","row"), w = el("div","wrap"); r.appendChild(el("span","grp",label)); chips.forEach(c=>w.appendChild(c)); r.appendChild(w); sb.appendChild(r)};
+    rows.forEach(r=>line(...r));
+    if(hid.length){
+      const n = [...cand, ...dup].reduce((a,b)=>a+subRows(b).length, 0);
+      const tg = el("button","tog", (open ? "편성후보·중복 접기 ▴" : "편성후보·중복 펼치기 ▾")+"  "+n+"편");
+      tg.onclick = ()=>{open = !open; try{localStorage.setItem("pool-open", open?"1":"")}catch(e){}; draw()};
+      sb.appendChild(tg);
+      if(open) hid.forEach(r=>line(...r));
+    }
+  }
+  else (cur.subs||[]).forEach(b=>subChip(b));
+}
+
+function drawConfirmed(){
+  const box = document.getElementById("cf"); box.replaceChildren();
+  ["녹음","영상"].forEach(k=>{
+    const col = el("div"), list = C.filter(c=>c.kind===k);
+    col.appendChild(el("h2",null,k+" "+list.length+"권"));
+    const tb = el("table"), body = el("tbody");
+    list.forEach((c,i)=>{const tr=el("tr"); tr.appendChild(el("td","c",(i+1)+"")); tr.appendChild(el("td",null,c.title)); tr.appendChild(el("td","c",c.length)); body.appendChild(tr)});
+    tb.appendChild(body); col.appendChild(tb); box.appendChild(col);
+  });
+}
+function drawRows(){
+  const isCf = tab==="confirmed";
+  document.getElementById("cf").hidden = !isCf; document.getElementById("main").hidden = isCf;
+  if(isCf){document.getElementById("empty").hidden = true; return drawConfirmed()}
+  const cur = tops.find(c=>c.id===tab), q = document.getElementById("q").value.trim().toLowerCase();
+  const list = (sub ? subRows(sub) : cur.rows()).filter(s=>!q || ((s.code||"")+" "+s.title).toLowerCase().includes(q));
+  const tb = document.getElementById("rows"); tb.replaceChildren();
+  list.forEach((s,i)=>{
+    if(i && list[i-1].todo && !s.todo){const d=el("tr","sep"); const c=el("td"); c.colSpan=6; d.appendChild(c); tb.appendChild(d)}
+    const tr = el("tr");
+    tr.appendChild(el("td","k cd",s.code||""));
+    tr.appendChild(el("td","k",s.kind));
+    const t = el("td");
+    if(s.kind==="영상"){const a=el("a",null,s.title); a.href="https://youtu.be/"+s.ref; a.target="_blank"; a.rel="noopener"; t.appendChild(a)}
+    else t.textContent = s.title;
+    if(s.n>=2) t.appendChild(el("span","n","("+s.n+")"));
+    tr.appendChild(t);
+    tr.appendChild(el("td","m",s.length));
+    tr.appendChild(el("td","m",s.date));
+    tr.appendChild(el("td","bk",s.books.join(" · ")));
+    tb.appendChild(tr);
+  });
+  const e = document.getElementById("empty");
+  e.hidden = list.length>0; e.textContent = "해당 소스 없음";
+}
+function draw(){drawChips(); drawRows()}
+document.getElementById("q").oninput = drawRows;
+draw();
+</script>
+</body>
+</html>

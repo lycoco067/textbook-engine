@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8">
+<!-- 공통 맺음말 — common-preface/preface.html 과 같은 틀·같은 서체. 본문은 머리말에 있는 내용만 되짚는다(새 주장 없음).
+     2면 = 뒷장(인용 + 출판사명). -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&display=swap');
+@page { size:A4; margin:2.6cm 2.4cm 2.4cm; }
+html,body { margin:0; padding:0; }
+body { font-family:"Noto Serif KR","Apple SD Gothic Neo",serif; color:#111; font-size:11pt; line-height:1.9; word-break:keep-all; }
+.head-en { font-size:8.5pt; letter-spacing:.28em; color:#444; font-weight:700; }
+h2.head { font-size:20pt; font-weight:700; letter-spacing:.1em; margin:0 0 .2em; }
+.headrule { border-top:1.5px solid #222; margin:.5em 0 1.6em; }
+p { margin:0 0 .9em; text-align:justify; text-indent:1em; orphans:2; widows:2; }
+p.noind { text-indent:0; margin-bottom:1.1em; }
+.sig { margin-top:2.4em; text-align:right; font-size:11pt; color:#222; line-height:1.7; }
+.back { page-break-before:always; height:23.5cm; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.back .q { font-size:15pt; font-weight:700; line-height:1.9; }
+.back .s { font-size:10.5pt; margin-top:.8em; color:#222; }
+.back .rule { width:30%; border-top:1px solid #222; margin:2.4em 0 1.3em; }
+.back .i { font-size:16pt; font-weight:900; letter-spacing:.5em; text-indent:.5em; }
+</style>
+</head>
+<body>
+  <div class="head-en">EPILOGUE</div>
+  <h2 class="head">맺음말</h2>
+  <div class="headrule"></div>
+
+  <p class="noind">지금까지 이 시리즈를 함께 공부하였습니다.</p>
+
+  <p>이 책들을 기록한 목적은 머리말에서 말씀드린 그대로입니다. 강의로 흩어져 있던 내용을 한자리에 모아, 처음 읽는 분도 차례를 따라 끝까지 이해하실 수 있게 하려는 것입니다.</p>
+
+  <p>각 권은 따로 읽어도 되지만, 차례대로 읽으시면 앞 권에서 세운 개념이 뒤 권에서 어떻게 넓어지는지 더 잘 보입니다. 처음에 낯설던 용어도 여러 장에 걸쳐 되풀이되면서 자연스럽게 익숙해집니다.</p>
+
+  <p>읽으시다가 궁금한 점이 생기면 해당 장을 다시 펼쳐 보시고, 책 뒤의 찾아보기와 용어 해설도 함께 활용해 주시기 바랍니다.</p>
+
+  <p>이 책이 공부하시는 모든 분들께 오래 곁에 두고 다시 꺼내 보는 길잡이가 되기를 바랍니다.</p>
+
+  <div class="sig">{{소속}} {{직함}}<br><b>{{저자}}</b></div>
+
+  <div class="back">
+    <div class="q">“{{뒷장 인용 첫 줄}}<br>{{뒷장 인용 둘째 줄}}”</div>
+    <div class="s">{{인용 출처}}</div>
+    <div class="rule"></div>
+    <div class="i">{{출판사}}</div>
+  </div>
+</body>
+</html>

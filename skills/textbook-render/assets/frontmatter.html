@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8">
+<!--
+  앞부속 = 고정 규격 2면. 첫 실물 판(331쪽)에서 확정됐고 사용자가 그대로 쓰기로 못박았다.
+
+    1면  속표지            (영문 기관명 · 제목 · 부제 · 가로줄 · 기관)
+    2면  머리말 + 판권      (머리말 본문 → 서명 → 아래쪽에 「이 책에 대하여」 표)
+
+  ⚠️ 면을 늘리지 않는다. 예전 템플릿은 판권과 일러두기를 각각 한 면씩 썼다(총 4면).
+     일러두기는 실측 없이 물려받으면 없는 범례를 알려 주게 되어(도해에 화(禍)가 0개인데
+     "노랑 = 화(禍)"라고 적혀 있었다) 아예 뺐다. 되살릴 일이 있으면 범례를
+     `grep -ho '#[0-9a-f]\{6\}' assets/*.svg` 로 실측하고 사용자에게 먼저 묻는다.
+  ⚠️ 판권을 머리말과 같은 면에 두는 것도 규격이다. 따로 떼면 앞부속이 한 면 늘어
+     본문 시작 면수가 밀리고, 목차 2패스가 그만큼 더 돈다.
+  ⚠️ 머리말은 격식체다. 본문 존댓말 100% 규칙(rules/41)은 본문 장에만 적용한다.
+-->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:ital,wght@0,400;0,600;0,700;0,900;1,400&display=swap');
+@page { size:A4; margin:2.4cm 2.2cm; }
+html,body { margin:0; padding:0; }
+body { font-family:"Noto Serif KR","Apple SD Gothic Neo",serif; color:#221a14; font-size:10.5pt; line-height:1.85; }
+.page { page-break-after:always; height:100%; }
+.page:last-child { page-break-after:auto; }
+
+/* 속표지 */
+.half { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; height:21cm; }
+.half .eng { font-size:9pt; letter-spacing:.3em; color:#9d4b3b; font-weight:700; }
+.half h1 { font-size:52pt; font-weight:900; letter-spacing:.16em; margin:.35em 0 .1em; }
+.half .sub { font-size:12pt; color:#5a4a3c; letter-spacing:.04em; }
+.half .rule { width:38%; border-top:1px solid #b99; margin:1.4em 0; }
+.half .inst { font-size:13pt; font-weight:700; letter-spacing:.1em; }
+
+/* 판권 — 머리말 면 아래쪽에 함께 얹는다 */
+.colophon { margin-top:2.6em; border-top:1px solid #ddd6c8; padding-top:1.1em; }
+.colophon h2 { font-size:10.5pt; letter-spacing:.1em; color:#5a4a3c; margin:0 0 .7em; }
+.colophon table { width:100%; border-collapse:collapse; font-size:9.5pt; }
+.colophon td { padding:3px 0; vertical-align:top; }
+.colophon td.k { width:5.6em; color:#8a6d1f; font-weight:700; }
+.colophon .fine { margin-top:1.6em; font-size:8.4pt; color:#6b6055; line-height:1.7; border-top:1px solid #ddd6c8; padding-top:.9em; }
+
+/* 본문 계열 페이지 */
+h2.head { font-size:17pt; font-weight:700; letter-spacing:.06em; margin:0 0 .2em; }
+.head-en { font-size:8.5pt; letter-spacing:.28em; color:#9d4b3b; font-weight:700; }
+.headrule { border-top:2px solid #c9a962; margin:.5em 0 1.4em; }
+p { margin:0 0 .95em; text-align:justify; }
+.sig { margin-top:2.2em; text-align:right; font-size:10pt; color:#4a4038; line-height:1.6; }
+blockquote { margin:.4em 0 .9em; padding:.5em .9em; background:#faf6ec; border-left:3px solid #c9a962; font-size:9.6pt; line-height:1.7; }
+</style></head>
+<body>
+
+<!-- 1면 · 속표지 -->
+<div class="page">
+  <div class="half">
+    <div class="eng">{{COVER_EN}}</div>
+    <h1>{{BOOK_TITLE}}</h1>
+    <div class="sub">{{BOOK_SUBTITLE}}</div>
+    <div class="rule"></div>
+    <div class="inst">{{INSTITUTE}}</div>
+  </div>
+</div>
+
+<!-- 2면 · 머리말 + 판권 -->
+<div class="page">
+  <div class="head-en">PREFACE</div>
+  <h2 class="head">머리말</h2>
+  <div class="headrule"></div>
+
+  {{PREFACE}}
+
+  <div class="sig">{{INSTITUTE}}<br>{{AUTHOR}}</div>
+
+  <div class="colophon">
+    <h2>이 책에 대하여</h2>
+    {{IMPRINT}}
+  </div>
+</div>
+
+</body></html>

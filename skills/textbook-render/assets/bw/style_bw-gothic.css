@@ -1,0 +1,273 @@
+@page {
+  size: A4;
+  margin: 2.5cm;
+  @top-center {
+    content: "책 제목 교재";
+    font-size: 9pt;
+    color: #9aa0a6;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-size: 10pt;
+    color: #1a1a1a;
+    font-weight: bold;
+  }
+}
+
+body {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-size: 11pt;
+  line-height: 1.8;
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: 24pt;
+  margin-top: 0;
+  border-bottom: 3px solid #c9a962;
+  padding-bottom: 0.5em;
+  color: #1a1a1a;
+}
+
+h2 {
+  font-size: 16pt;
+  margin-top: 1.5em;
+  color: #1a1a1a;
+  border-left: 4px solid #c9a962;
+  padding-left: 0.5em;
+}
+
+h3 {
+  font-size: 13pt;
+  margin-top: 1.2em;
+  color: #333;
+}
+
+h4 {
+  font-size: 11pt;
+  margin-top: 1em;
+  color: #444;
+}
+
+blockquote {
+  border-left: 4px solid #c9a962;
+  padding-left: 1em;
+  margin-left: 0;
+  margin-right: 0;
+  color: #555;
+  font-style: italic;
+  background: #fafafa;
+  padding: 0.5em 1em;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+  font-size: 10pt;
+}
+
+th, td {
+  border: 1px solid #e3e6ea;
+  padding: 0.55em 0.8em;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #243b53;
+  color: #ffffff;
+  font-weight: 600;
+  border-color: #243b53;
+}
+
+tr:nth-child(even) {
+  background: #fafafa;
+}
+
+code {
+  background: #f4f4f4;
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-size: 0.9em;
+  font-family: "SF Mono", "Monaco", monospace;
+}
+
+pre {
+  background: #2d2d2d;
+  color: #f8f8f2;
+  padding: 1em;
+  border-radius: 5px;
+  overflow-x: auto;
+  font-size: 9pt;
+  line-height: 1.5;
+}
+
+pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+ul, ol {
+  margin: 0.5em 0;
+  padding-left: 1.5em;
+}
+
+li {
+  margin: 0.3em 0;
+}
+
+/* 체크박스 리스트 스타일 (학습 목표용) */
+ul.task-list,
+ul:has(> li > input[type="checkbox"]) {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.task-list > li,
+ul:has(> li > input[type="checkbox"]) > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5em;
+  margin: 0.8em 0;
+  padding-left: 2em;
+  text-indent: 0;
+}
+
+/* 체크박스 스타일 */
+input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1em;
+  height: 1em;
+  border: 2px solid #c9a962;
+  border-radius: 3px;
+  background: white;
+  margin: 0.15em 0.5em 0 0;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+}
+
+input[type="checkbox"]:checked {
+  background: #c9a962;
+}
+
+/* 학습 목표 박스 (명시적 class로만 적용 — 일반 목록 오염 방지) */
+.objectives ul { list-style: none; padding-left: 0; }
+.objectives ul > li {
+  position: relative;
+  padding-left: 1.8em;
+  margin: 0.7em 0;
+}
+.objectives ul > li::before {
+  content: "☐";
+  position: absolute;
+  left: 0;
+  color: #c9a962;
+  font-size: 1.1em;
+}
+
+/* 본문 이미지(다이어그램) */
+img {
+  display: block;
+  max-width: 100%;
+  max-height: 23cm;        /* 한 페이지 안에 들어오게(세로 넘침·잘림 방지) */
+  margin: 1.2em auto;
+  border-radius: 8px;
+}
+
+/* 본문 구분선(md의 ---)은 그리지 않는다. 꼭지(h2)의 번호 칸과 아래 줄은 그대로. (2026-10-27) */
+hr {
+  display: none;
+}
+
+strong {
+  color: #1a1a1a;
+}
+
+p {
+  margin: 0.8em 0;
+  text-align: justify;
+}
+
+a {
+  color: #c9a962;
+  text-decoration: none;
+}
+
+/* 형광펜 — 성경 본문/핵심어 강조 */
+mark {
+  background: #ffe98a;
+  color: inherit;
+  padding: 0.02em 0.14em;
+  border-radius: 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* ===== 흑백·고딕 굵게 오버라이드 (2026-09-30) ===== */
+@page {
+  @top-center { content: none; }
+  @bottom-center { content: counter(page); font-size: 12pt; color: #000; font-weight: 900; font-family: "Apple SD Gothic Neo", sans-serif; }
+}
+body { font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-weight: 700; color: #000; }
+h1, h2, h3, h4 { font-weight: 900; color: #000; }
+h1 { border-bottom: 3px solid #000; }
+h2 { border-left: 5px solid #000; }
+strong, b { font-weight: 900; color: #000; }
+blockquote { border-left: 4px solid #000; color: #222; background: #f0f0f0; font-style: italic; }
+th { background: #d9d9d9; color: #000; font-weight: 900; border-color: #999; }   /* 표 제목 행 = 연회색 + 검정 굵은 글씨 (textbook-design 확정 규격, 2026-11-30 엔진 반영) */
+th, td { border-color: #999; }
+tr:nth-child(even) { background: #f2f2f2; }
+a { color: #000; }
+mark { background: #dcdcdc; color: #000; }
+hr { border-top-color: #999; }
+input[type="checkbox"] { border-color: #000; }
+input[type="checkbox"]:checked { background: #000; }
+.objectives ul > li::before { color: #000; }
+em.ref { font-style: normal; font-weight: 700; display: inline-block; transform: skewX(-13deg); margin: 0 .08em; }
+pre { background: #f0f0f0; color: #000; }  /* 흑백 인쇄 — 검은 박스는 잉크만 먹는다. 인용 박스와 같은 옅은 회색 */
+
+/* ── 부 예고 속표지 (부 끝 장 맨 뒤, 한 쪽 전체) ───────── */
+.partnext {
+  page-break-before: always;
+  /* page-break-after 는 두지 않는다 — 다음 장 앞 구분 div(page-break-before)와 겹쳐 그 div 만 든 빈 쪽이 생겼다(2026-12-07 실물 5곳) */
+  height: 24cm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.partnext .pd-no { font-size: 12pt; font-weight: 700; letter-spacing: 0.4em; text-indent: 0.4em; color: #000; }
+.partnext .pd-title { font-size: 26pt; font-weight: 900; margin-top: 0.5em; line-height: 1.3; color: #000; }
+.partnext .pd-rule { width: 32%; border-top: 1px solid #000; margin: 1.1em 0 0.9em; }
+.partnext .pd-sub { max-width: 68%; font-size: 11.5pt; line-height: 2; word-break: keep-all; color: #000; }
+
+/* ── 2026-10-17 가독성: 본문 12pt, 성경 인용은 절마다 한 줄, 형광펜은 회색 바탕 + 흰 글자 ── */
+body { font-size: 12pt; }
+table { font-size: 11pt; }
+blockquote p { white-space: pre-line; }
+/* padding·clone을 쓰면 weasyprint가 형광펜 앞에서 줄을 억지로 끊어 윗줄 글자 간격이 벌어진다 → 둘 다 뺀다 */
+mark { background: #111; color: #fff; padding: 0.28em 0; box-decoration-break: slice; -webkit-box-decoration-break: slice; }
+.partnext .pd-sub { font-size: 12pt; }
+/* 형광펜 안의 굵은 글씨도 같은 흰색 — 굵게(strong) 규칙이 검정으로 덮어쓰지 않게 한다 */
+mark strong, mark b, mark em { color: #fff; }
+
+/* 굵은 핵심어는 기울여서도 보이게 한다. 한글은 font-style 로 안 기울어 em.ref 처럼 skewX 를 쓴다.
+   인용 속 절 번호는 제외(블록 전체가 이미 이탤릭이라 번호까지 기울이면 읽기 어렵다). */
+strong, b { display: inline-block; transform: skewX(-13deg); margin: 0 0.06em; }
+blockquote strong, blockquote b { display: inline; transform: none; margin: 0; }
+
+/* ── 2026-10-20 소제목·장절 개편 + 끊김 방지 ─────────────────────────
+   소제목: 검정 번호 칸 + 제목 + 가는 밑줄. 장절은 원래 모양 그대로, 줄 끝에서만 안 끊기게. */
+h2 { border-left: none; border-bottom: 1.5px solid #000; padding: 0 0 0.3em; margin: 1.9em 0 0.8em; font-size: 15pt; }
+h2 .hn { display: inline-block; min-width: 1.45em; padding: 0.04em 0.28em; margin-right: 0.55em; background: #111; color: #fff; text-align: center; font-size: 0.88em; }
+em.ref { font-style: normal; font-weight: 700; display: inline-block; transform: skewX(-13deg); margin: 0 0.08em; white-space: nowrap; }  /* 장절 디자인은 보류(사용자가 따로 함) — 원래 기울임 + 줄 안 끊김만 */
+.rw { white-space: nowrap; }
+/* 쪽·줄 중간에서 끊기지 않게: 제목은 다음 글과 붙이고, 인용·표·그림은 한 덩어리로, 단락은 한두 줄만 남기지 않는다 */
+h1, h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+blockquote, table, tr, pre, figure, img { page-break-inside: avoid; break-inside: avoid; }
+p { orphans: 3; widows: 3; }

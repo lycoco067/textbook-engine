@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+venv/
+out/
+skills/textbook-spread/assets/fonts/
+skills/textbook-design/assets/ref/
+out/

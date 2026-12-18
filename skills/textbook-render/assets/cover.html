@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:ital,wght@0,400;0,600;0,700;0,900;1,400&display=swap');
+@page { size: A4; margin: 0; }
+html, body { margin: 0; padding: 0; }
+.cover-page {
+  width: 210mm; height: 297mm;
+  box-sizing: border-box;
+  background-color: {{COVER_BG}};
+  background-image: radial-gradient(rgba(255,255,255,0.30) 1.1px, transparent 1.2px);
+  background-size: 9px 9px;
+  padding: 11mm;
+}
+.cover-frame {
+  position: relative;
+  width: 100%; height: 100%;
+  box-sizing: border-box;
+  background: {{COVER_PANEL}};
+  border: 1px solid #4b4634;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: space-between;
+  text-align: center;
+  padding: 2.4cm 2cm 2.1cm;
+  font-family: "Noto Serif KR", serif;
+}
+.corner { position: absolute; width: 13px; height: 13px; }
+.corner::before, .corner::after { content: ""; position: absolute; background: #6d6a52; }
+.corner::before { left: 50%; top: 0; width: 1px; height: 100%; transform: translateX(-50%); }
+.corner::after { top: 50%; left: 0; height: 1px; width: 100%; transform: translateY(-50%); }
+.corner.tl { top: 9px; left: 9px; }
+.corner.tr { top: 9px; right: 9px; }
+.corner.bl { bottom: 9px; left: 9px; }
+.corner.br { bottom: 9px; right: 9px; }
+.cover-top { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.cover-eng {
+  font-size: 11pt; font-weight: 700; letter-spacing: 0.28em;
+  color: #2b2118; text-transform: uppercase;
+}
+.cover-emblem { margin-top: 0.9em; }
+.cover-emblem img { width: 118px; height: 118px; object-fit: contain; }
+/* 로고 토큰이 빈 문자열로 치환될 때(src="data:image/png;base64,") 깨진 이미지 박스 대신 그냥 접히게 한다 */
+.cover-emblem img[src$=","] { display: none; }
+img { max-width: 100%; }
+.cover-diamond { color: #9d4b3b; font-size: 11pt; margin-top: 0.5em; line-height: 1; }
+.cover-title {
+  font-family: "Noto Serif KR", serif;
+  font-size: 66pt; font-weight: 900;
+  color: #1c150f; letter-spacing: 0.16em; line-height: 1.05;
+  margin: 0.15em 0 0;
+}
+.cover-subtitle {
+  font-size: 12pt; font-weight: 400;
+  color: #4a4038; letter-spacing: 0.04em; margin-top: 0.4em;
+}
+.cover-badge {
+  display: inline-block;
+  background: #9d4b3b; color: #f2ead9;
+  font-family: "Noto Serif KR", serif;
+  font-size: 12pt; font-weight: 700;
+  letter-spacing: 0.5em; text-indent: 0.5em;
+  padding: 0.3em 1.5em; margin-top: 0.9em;
+  border-radius: 4px;
+}
+.cover-bottom { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.cover-quote {
+  font-family: "Noto Serif KR", serif; font-style: italic;
+  font-size: 12pt; font-weight: 400; color: #4a4038;
+  line-height: 1.7; letter-spacing: 0.02em; margin: 0;
+}
+.cover-rule { width: 46%; border-top: 1px solid rgba(75,70,52,0.55); margin: 0.8em 0 0.8em; }
+.cover-inst { font-size: 30pt; font-weight: 700; letter-spacing: 0.12em; color: #2a211a; }
+.cover-author { font-size: 22pt; font-weight: 700; letter-spacing: 0.05em; color: #2a211a; margin-top: 0.5em; }
+</style>
+</head>
+<body>
+<div class="cover-page">
+  <div class="cover-frame">
+    <span class="corner tl"></span><span class="corner tr"></span>
+    <span class="corner bl"></span><span class="corner br"></span>
+    <div class="cover-top">
+      <div class="cover-eng">{{COVER_EN}}</div>
+      <div class="cover-emblem"><img src="data:image/png;base64,{{COVER_LOGO_DATA}}" alt=""/></div>
+      <div class="cover-diamond">&#9670;</div>
+      <div class="cover-title">{{BOOK_TITLE}}</div>
+      <div class="cover-subtitle">{{BOOK_SUBTITLE}}</div>
+      <div class="cover-badge">{{BOOK_BADGE}}</div>
+    </div>
+    <div class="cover-bottom">
+      <div class="cover-inst">{{INSTITUTE}}</div>
+      <div class="cover-author">{{AUTHOR}}</div>
+      <div class="cover-rule"></div>
+      <div class="cover-quote">{{COVER_QUOTE}}</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

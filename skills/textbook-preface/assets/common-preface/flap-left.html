@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+@page { size: 90mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; }
+body { width:90mm; height:297mm; font-family:"Pretendard","Apple SD Gothic Neo",sans-serif; color:#111; position:relative; }
+.flap { position:absolute; top:0; left:0; right:0; bottom:0; padding:30mm 9mm 18mm 11mm; }
+h4 { margin:0 0 7mm; font-size:15pt; font-weight:900; letter-spacing:.3em; padding-bottom:3mm; border-bottom:1.5px solid #111; }
+ul { list-style:none; margin:0; padding:0; }
+li { font-size:9.5pt; font-weight:700; line-height:1.5; padding:2.6mm 0 2.6mm 3.5mm; position:relative; word-break:keep-all; }
+li::before { content:"•"; position:absolute; left:0; }
+.yt { position:absolute; left:11mm; right:9mm; bottom:18mm; border-top:1.5px solid #111; padding-top:5mm; }
+.yt div { display:flex; align-items:center; font-size:11pt; font-weight:900; margin-top:3mm; }
+.yt svg { height:12pt; width:auto; margin-right:2.5mm; flex:none; }
+</style></head><body>
+<div class="flap">
+  <h4>약력</h4>
+  <ul>
+    <li>{{약력1}}</li>
+    <li>{{약력2}}</li>
+    <li>{{약력3}}</li>
+    <li>{{약력4}}</li>
+    <li>{{약력5}}</li>
+  </ul>
+  <div class="yt">
+    <div><svg viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#111"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>{{채널1}}</div>
+    <div><svg viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#111"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>{{채널2}}</div>
+  </div>
+</div>
+</body></html>

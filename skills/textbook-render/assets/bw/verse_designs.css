@@ -1,0 +1,81 @@
+/* 말씀 블록 8종 — scripts/verse_designs.py 의 마크업과 짝 (디자인 시안에서 옮김). 모든 값 흑백. */
+.m-ref { font-weight: 900; }
+/* M1 · ref_01 거대한 따옴표 + 가는 큰 글씨 + 그림 */
+.m1 { position: relative; margin: 4mm 0 8mm; page-break-inside: avoid; }
+.m1-q { position: absolute; left: -4mm; top: -14mm; font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 300pt; line-height: 1; color: #000; }
+.m1-t { margin-left: 62mm; }
+.m1 .v { font-weight: 300; font-size: 15.5pt; line-height: 1.38; margin: 0 0 1.5mm; text-align: left; word-break: keep-all; }
+.m1 .vn { font-weight: 700; font-size: 10pt; margin-right: 1.5mm; vertical-align: 0.25em; }
+.m1-fig { margin: 4mm 0 0 56mm; display: flex; align-items: flex-end; gap: 3mm; }
+.m1-fig img { width: 58mm; height: 46mm; object-fit: cover; margin: 0; border-radius: 0; }
+.m1-cap { font-size: 8.5pt; line-height: 1.45; font-weight: 500; }
+.m1-cap b { font-weight: 900; display: block; transform: none; margin: 0; font-size: 10pt; }
+.m1.lite { min-height: 0; } .m1.lite .m1-q { font-size: 160pt; top: -8mm; } .m1.lite .m1-t { margin-left: 30mm; }
+.m1.lite .v { font-size: 12.5pt; } .m1.lite .m-ref { margin: 1mm 0 0 30mm; font-size: 10pt; }
+
+/* M2 · ref_02 위아래 굵은 줄 + 꽉 찬 굵은 글씨 */
+.m2 { border-top: 3.2pt solid #000; border-bottom: 3.2pt solid #000; padding: 3.5mm 0 3mm; margin: 6mm 0 7mm; page-break-inside: avoid; }
+.m2 .v { font-weight: 900; font-size: 14.5pt; line-height: 1.32; letter-spacing: -0.02em; margin: 0; text-align: justify; word-break: keep-all; }
+.m2 .vn { font-size: 9pt; vertical-align: 0.4em; margin-right: 1mm; }
+.m2 .m-ref { text-align: right; font-size: 9.5pt; margin-top: 1.5mm; letter-spacing: .08em; }
+
+/* M3 · ref_03 검정 상자 흰 글씨 + 상자 아래로 흘러내리는 큰 따옴표 */
+.m3 { position: relative; margin: 6mm 0 30mm; page-break-inside: avoid; }
+.m3-box { background: #000; color: #fff; padding: 7mm 8mm 9mm; width: 118mm; }
+.m3 .v { color: #fff; font-weight: 500; font-size: 11pt; line-height: 1.6; margin: 0 0 1mm; text-align: left; }
+.m3 .vn { font-weight: 900; margin-right: 1.5mm; }
+.m3 .m-ref { color: #fff; font-size: 9pt; margin-top: 3mm; font-weight: 700; }
+.m3-q { position: absolute; left: 84mm; top: calc(100% - 24mm); font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 230pt; line-height: 1; color: #000; }
+
+/* M4 · ref_04 굵은 장절 제목 + 뻗는 가로선, 연회색 바탕 */
+.m4 { background: #e4e4e4; padding: 7mm 9mm 8mm; margin: 6mm 0 7mm; page-break-inside: avoid; }
+.m4-h { display: flex; align-items: center; gap: 5mm; margin-bottom: 4mm; }
+.m4-h .m-ref { font-size: 19pt; white-space: nowrap; }
+.m4-h i { flex: 1; border-top: 1.4pt solid #000; }
+.m4 .v { font-weight: 800; font-size: 12pt; line-height: 1.38; margin: 0 0 1.2mm; text-align: left; }
+.m4 .vn { margin-right: 1.5mm; font-weight: 900; }
+
+/* M5 · ref_05 큰 글자 + 동그라미 세로선 + 오른쪽 본문 (b = 큰 따옴표, j = 세리프 J) */
+.m5 { display: flex; align-items: stretch; margin: 6mm 0 7mm; page-break-inside: avoid; }
+.m5-big { flex: none; width: 27mm; font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 400; text-align: right; padding-right: 3mm; align-self: center; line-height: .8; }
+.m5-line { flex: none; width: 0; border-left: 1px solid #000; position: relative; margin: 0 6mm 0 0; }
+.m5-line::before, .m5-line::after { content: ""; position: absolute; left: -4px; width: 5px; height: 5px; border: 1.2px solid #000; border-radius: 50%; background: #fff; }
+.m5-line::before { top: -6px; } .m5-line::after { bottom: -6px; }
+.m5-t { flex: 1; padding: 1mm 0; }
+.m5 .m-ref { font-size: 11pt; margin: 0 0 2mm; letter-spacing: .05em; }
+.m5 .v { font-weight: 500; font-size: 10.5pt; line-height: 1.65; margin: 0 0 1mm; text-align: left; }
+.m5 .vn { font-weight: 900; margin-right: 1.5mm; }
+
+/* M6 · ref_06 따옴표 + 기울인 굵은 명조 + 사선 + 큰 숫자 */
+.m6 { position: relative; margin: 6mm 0 8mm; padding: 0 0 4mm; page-break-inside: avoid; }
+.m6-q { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 44pt; line-height: .7; height: 9mm; }
+.m6 .v { font-family: 'Nanum Myeongjo', 'AppleMyungjo', serif; font-weight: 800; font-size: 16pt; line-height: 1.42; margin: 0 0 1mm; width: 104mm; transform: skewX(-9deg); transform-origin: 0 100%; text-align: left; word-break: keep-all; }
+.m6 .vn { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-size: 11pt; margin-right: 1.5mm; }
+.m6-q2 { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 44pt; line-height: .7; margin-top: 4mm; }
+.m6-num { position: absolute; right: 2mm; bottom: 0; font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 26pt; line-height: 1; letter-spacing: -.01em; white-space: nowrap; }
+.m6-num em.ref { font-style: normal; }
+.m6 svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+
+/* M7 · ref_07 회색 상자 + 큰 따옴표 + 작은 본문 */
+.m7 { background: #6a6a6a; padding: 6mm 9mm 7mm; margin: 6mm 22mm 7mm; page-break-inside: avoid; }
+.m7-q { font-family: 'Bodoni 72', 'Didot', 'Georgia', serif; font-weight: 700; font-size: 64pt; line-height: .62; height: 13mm; color: #000; }
+.m7 .v { color: #fff; font-weight: 500; font-size: 10pt; line-height: 1.62; margin: 0 0 .8mm; text-align: left; }
+.m7 .vn { font-weight: 900; margin-right: 1.5mm; }
+.m7 .m-ref { color: #fff; font-size: 8.5pt; margin-top: 3mm; }
+
+.vb { break-inside: avoid; page-break-inside: avoid; }
+.vb p.v, .vb p.m-ref { text-indent: 0; }
+
+/* 박스형 말씀(M3·M4·M7)은 회색 바탕 + 검정 글씨만. 흰 글씨 금지 (2026-12-15 사용자 "배경색을 회색으로, 흰색 글씨 대신 항상 검정색 글씨") */
+.m3-box, .m4, .m7 { background: #e4e4e4; color: #000; }
+.m3 .v, .m3 .m-ref, .m7 .v, .m7 .m-ref, .m7-q,
+.m3 .v *, .m3 .m-ref *, .m7 .v *, .m7 .m-ref * { color: #000 !important; }
+
+/* 따옴표는 전부 크고 두껍게 (2026-12-15 사용자 "따옴표 박스는 전부 크고 두껍게") */
+.m1-q, .m3-q, .m5-big, .m6-q, .m6-q2, .m7-q { font-weight: 900; -webkit-text-stroke: 2.4pt currentColor; }
+.m1.lite .m1-q { font-size: 220pt; top: -12mm; } .m1.lite .m1-t { margin-left: 40mm; } .m1.lite .m-ref { margin-left: 40mm; }
+.m3-q { font-size: 300pt; top: calc(100% - 20mm); }
+.m3 { margin-bottom: 44mm; }
+.m6-q, .m6-q2 { font-size: 72pt; } .m6-q { height: 14mm; }
+.m7-q { font-size: 110pt; height: 22mm; }
+.m5-big { font-size: 160pt !important; }

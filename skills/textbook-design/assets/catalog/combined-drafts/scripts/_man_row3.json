@@ -1,0 +1,58 @@
+[
+ {
+  "row": 3,
+  "ref": "ref_01",
+  "file": "row3_after-part-title/C1_ch2.png",
+  "pdf": "row3_after-part-title/C1_ch2.pdf",
+  "ch": 2,
+  "part": 1,
+  "title": "같은 자료를 다르게 읽기",
+  "desc": "먹 번짐 + 비둘기 선화(PSF), 오른쪽 정렬 제목, 번짐 윤곽 따라 흐르는 본문",
+  "pos": "장 첫 쪽",
+  "folio": [
+   13
+  ]
+ },
+ {
+  "row": 3,
+  "ref": "ref_02",
+  "file": "row3_after-part-title/C2_ch34.png",
+  "pdf": "row3_after-part-title/C2_ch34.pdf",
+  "ch": 34,
+  "part": 5,
+  "title": "한 장을 마치며 남기는 것",
+  "desc": "쾰러 도감 포도나무 판화 소품 + 가운데 제목 + 드롭캡",
+  "pos": "장 첫 쪽",
+  "folio": [
+   302
+  ]
+ },
+ {
+  "row": 3,
+  "ref": "ref_04",
+  "file": "row3_after-part-title/C4_ch14.png",
+  "pdf": "row3_after-part-title/C4_ch14.pdf",
+  "ch": 14,
+  "part": 3,
+  "title": "자료를 모으는 순서",
+  "desc": "검정 꼬리표 장 번호 + 큰 제목 + 드롭캡(꼭지는 기본 꼴)",
+  "pos": "장 첫 쪽",
+  "folio": [
+   null
+  ]
+ },
+ {
+  "row": 3,
+  "ref": "ref_05",
+  "file": "row3_after-part-title/C5_ch40.png",
+  "pdf": "row3_after-part-title/C5_ch40.pdf",
+  "ch": 40,
+  "part": 6,
+  "title": "노트를 다시 펼치는 날",
+  "desc": "왼쪽 위 검정 반쪽 + 경계 부 이름 상자, 오른쪽 \"40|\" 숫자형 제목",
+  "pos": "장 첫 쪽 펼침면(왼쪽 = row2 속표지와 택1)",
+  "folio": [
+   357
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "row": 5,
+  "ref": "ref_00",
+  "file": "row5_chapter-number/T1_ch12_gray.png",
+  "pdf": "row5_chapter-number/T1_ch12_gray.pdf",
+  "ch": 12,
+  "part": 2,
+  "title": "앞 장과 이어 읽으면 흐름이 보인다",
+  "desc": "확정 — 회색 세로 탭 + 장 번호(지금 인쇄본 기준), 짝수 쪽 왼쪽·홀수 쪽 오른쪽 바깥 가장자리",
+  "pos": "본문 3번째 소제목",
+  "folio": [
+   108,
+   109
+  ]
+ }
+]

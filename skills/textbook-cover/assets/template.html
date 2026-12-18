@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>표지 시안</title>
+<!--
+  레퍼런스 ref_N 하나당 .cover 하나. 순서 = ref 번호.
+  머리 주석에 "N 레퍼런스이름 → 글꼴 + 그림 출처" 를 한 줄씩 적어 둔다.
+  render_covers.py 가 .cover 를 문서 순서대로 찍는다.
+-->
+<style>
+/* 글꼴은 전부 fonts/ 에 내려받은 파일 (noonnu.py get ...) */
+@font-face{font-family:Hahmlet;font-weight:300;src:url(fonts/Hahmlet-Light.woff2)}
+
+:root{
+  /* 색은 레퍼런스에서 PIL로 뽑은 값만 */
+  --c1-bg:#aebbc2; --ink:#161616;
+}
+body{margin:0;background:#ddd;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.cover{position:relative;width:1000px;height:1500px;overflow:hidden;flex:none}
+.abs{position:absolute}
+/* 종이 질감: 레퍼런스에 질감이 있을 때만 .grain 을 붙이고 --grain 으로 세기 조절 */
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:var(--grain,.18);
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+#c1{background:var(--c1-bg);color:var(--ink)}
+#c1 .title{left:522px;top:122px;font:300 104px/1.22 Hahmlet}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<div class="cover" id="c1">
+  <div class="abs title">제목<br>둘째 줄</div>
+</div>
+
+</body>
+</html>

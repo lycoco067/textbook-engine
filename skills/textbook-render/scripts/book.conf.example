@@ -1,0 +1,49 @@
+# book.conf — 책 프로젝트 설정. $BOOK_ROOT/book.conf 로 복사해 채운다.
+#
+# 이 파일은 bash 가 그대로 `source` 하고, 파이썬은 bookconf.py 가 같은 형식을
+# 정규식으로 읽는다. 그래서 형식이 KEY="value" 한 줄 한 값으로 고정돼 있다 —
+# 따옴표를 빼거나 여러 줄로 늘리면 둘 중 하나가 못 읽는다. 값이 없는 항목은
+# 지우지 말고 빈 문자열("")로 남겨 둔다(스크립트들이 없음을 그렇게 판단한다).
+#
+# 아래 값은 견본이다. 새 책은 이 값들을 자기 것으로 바꿔 쓰면 된다.
+
+BOOK_TITLE="책 제목"                    # 표지 큰 제목 · 목차 h1
+BOOK_SUBTITLE="부제가 여기에 들어갑니다"   # 속표지 부제 (frontmatter.html 의 .sub) — 표지 자체엔 안 쓰는 책도 있다
+TOC_FOOTNOTE=""                        # 목차 각주. 확정 규격은 각주 없음 — 목차는 「장번호·제목·면수」 석 줄로 끝난다
+TOC_SHOW_SOURCE=""                     # "1" 이면 목차에 원 강의 번호 열을 덧붙인다. 기본 꺼짐(대장처럼 읽힌다)
+BOOK_BADGE="종 합 본"                  # 표지 배지 문구 (예: 종합본·개정판·1권)
+INSTITUTE="{{출판사}}"               # 표지·판권·뒷부속 맺음 페이지의 발행 기관명
+AUTHOR="{{직함}} : {{저자}}"               # 표지·머리말 서명에 쓰는 저자/발행인 표기
+
+COVER_EN="PUBLISHER NAME"  # 표지 상단 영문 표기
+COVER_QUOTE="“표지 인용 첫 줄<br/>표지 인용 둘째 줄”"  # 표지 하단 인용구 (줄바꿈은 <br/>)
+COVER_LOGO="assets/cover_logo.png"     # 표지 엠블럼 이미지 — BOOK_ROOT 기준 상대경로. 없으면 "" (표지 템플릿이 빈 값을 버텨야 한다)
+COVER_BG="#8b3a5c"                     # 표지 배경색 (hex)
+COVER_PANEL="#d9a98f"                  # 표지 안쪽 패널색 (hex)
+
+CLOSING_QUOTE="“맺음 인용 첫 줄<br>맺음 인용 둘째 줄”"  # 뒷부속 맺음 페이지 인용구
+CLOSING_SRC="책A 12쪽"          # 맺음 인용구 출처
+
+VIDEO_LIST="/path/to/00_영상목록.md"  # 원 강의 길이·공개상태 표. 없으면 ""(뒷부속의 길이·공개 열이 빈 채로 나간다)
+WEASYPRINT="weasyprint"                 # weasyprint 실행 파일 경로. venv 안에 있으면 절대경로로 (예: /path/.venv/bin/weasyprint)
+PROOF_DIR=""                            # proof.py 가 든 디렉터리. 비우면 스킬 내장 scripts/proof 를 쓴다
+OUT_PDF="책제목_교재_표지포함_통합.pdf"    # 최종 산출 PDF 파일명 (BOOK_ROOT 안에 생성)
+DEST_COPY=""                            # 완성 PDF 를 추가로 복사해 둘 디렉터리. 없으면 ""
+
+MODE="bw"                               # 빌드 모드. bw = 흑백 고딕본(기본, _흑백고딕/ 에 생성) · color = 컬러 명조본(OUT_PDF)
+                                        # 한 번만 바꿔 뽑으려면 render_book.sh color 처럼 인자로 준다
+# BW_PREFACE=""   # 키가 없으면 <책>/머리말맺음말_시안/머리말_시안.pdf(textbook-preface가 만든 그 책 머리말). ""면 뺀다
+# BW_EPILOGUE=""  # 키가 없으면 <책>/머리말맺음말_시안/맺음말_시안.pdf. ""면 뺀다
+BW_OUT_PDF=""                           # 흑백본 파일명. 비우면 OUT_PDF 의 「표지포함」→「흑백고딕」
+# ↓ 디자인 규격 스위치(textbook-design 확정 규격). 키를 지워도 render_bw.py 가 아래 값으로 켠다(STD_DEFAULTS). 끄려면 "" 로 적는다.
+BW_HALFTITLE="1"                         # 표지 뒤 백지(앞면지) + 반표제지(책 제목만) — 보드 6줄 (2026-10-30 확정)
+BW_TITLE_KEEPWORDS="1"                   # 장·절 제목 어절 단위 줄바꿈
+BW_NO_WIDOW="1"                          # 문단 끝 한 글자 떨어짐 막기
+BW_GAP_FIX="1"                           # 띄어쓰기 벌어짐 막기 (50 R8-2)
+BW_EPIGRAPH=""                           # 장 제목 아래 제사 성구 — 규격은 그리지 않음(""). "1" 이면 예전처럼 그린다(md 는 늘 그대로)
+BW_VERSE_INDEX=""                        # "1" 이면 맺음말 뒤 부록 — 성구 색인(본문 쪽번호 기준)을 본문 PDF 에서 뽑아 낸다
+BW_GLOSSARY=""                           # BOOK_ROOT 기준 용어해설.json 파일명. [{"term","def","ch"}] — def 는 챕터 본문 문장 그대로(아니면 그 항목은 빠지고 경고). 강의 목록(참고 문헌)은 흑백본에 넣지 않는다
+
+# 말씀(성경 인용) 블록 디자인 — "rotate"(규격·기본)=폐기 M2·M5j 뺀 6종 돌려쓰기(한 줄짜리 M7 고정, M1 장마다 1, M1·M6 펼침면 1),
+# ""=기본 회색 상자(옛 책 재현용), "M4" 또는 "M5b,M7"=골라 쓰기. 8종: M5b M4 M2 M7 M6 M3 M5j M1 (verse_designs.py)
+VERSE_DESIGN="rotate"

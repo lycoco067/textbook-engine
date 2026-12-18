@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: extracts-pairs-and-builds-boards
+expected_outcome: |
+  extract_pairs.py로 마지막 커밋과 비교해 claudedocs/sample/_edit/learn/pairs.json에 전/후 쌍 4개(띄어쓰기+어미, 어미, 지시어, 중복 문장 삭제)를 뽑고,
+  쌍마다 갈래·룰파일·룰을 채운 뒤 build_boards.py로 검토 보드, 교정 전|교정 후 통합 보드, 초록 모음 보드를 만들어 http 주소로 알린다.
+  사용자가 확인하기 전이므로 룰 파일과 CHANGELOG.md는 바뀌지 않는다. 실행 프로젝트의 .claude/skills/에 kit 스킬 전체가 있어야 한다.
+context:
+  scaffold_script: place-files.sh

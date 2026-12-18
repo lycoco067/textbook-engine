@@ -1,0 +1,89 @@
+[
+ {
+  "row": 4,
+  "ref": "ref_01",
+  "file": "row4_body/D1_ch12.png",
+  "pdf": "row4_body/D1_ch12.pdf",
+  "ch": 12,
+  "part": 2,
+  "title": "행위 심판은 벌이 아니라 상급 심판",
+  "desc": "왼쪽 그림 띠 + 뒤에 깔린 큰 글자 + 형광펜 문장 큰 인용 + 두 단",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   109
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_02",
+  "file": "row4_body/D2_ch17.png",
+  "pdf": "row4_body/D2_ch17.pdf",
+  "ch": 17,
+  "part": 3,
+  "title": "크로노스·카이로스·호라와 성령, 그리고 니고데모",
+  "desc": "가운데로 굽이쳐 오르는 연기·불길(직접 그림), 양쪽 단이 윤곽을 따라 흐름",
+  "pos": "본문 6번째 소제목",
+  "folio": [
+   155
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3a_ch30.png",
+  "pdf": "row4_body/D3a_ch30.pdf",
+  "ch": 30,
+  "part": 5,
+  "title": "세족식은 율법에서 복음으로의 씻김",
+  "desc": "펼침면 ① 위 판화 + 아래 본문, 오른쪽 쪽으로 이어짐",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   266,
+   267
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3c_ch42.png",
+  "pdf": "row4_body/D3c_ch42.pdf",
+  "ch": 42,
+  "part": 6,
+  "title": "빌라도는 예수의 죄 없음을 선포했다",
+  "desc": "펼침면 ③ 왼쪽 전면 그림(쪽 번호 없음) + 오른쪽 본문",
+  "pos": "본문 5번째 소제목",
+  "folio": [
+   379
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3d_ch9.png",
+  "pdf": "row4_body/D3d_ch9.pdf",
+  "ch": 9,
+  "part": 2,
+  "title": "나의 양식은 추수다",
+  "desc": "펼침면 ④ 왼쪽 아래 밀 이삭(쾰러 도감), 오른쪽 위 밀레 그림",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   80,
+   81
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_04",
+  "file": "row4_body/D4_ch28.png",
+  "pdf": "row4_body/D4_ch28.pdf",
+  "ch": 28,
+  "part": 4,
+  "title": "마귀는 쫓겨난 것이 아니라 집행유예",
+  "desc": "텍스트랩 — 왼쪽 큰 명조 소제목 + 드롭캡, 오른쪽 늘어진 뱀 윤곽 따라 흐름",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   248,
+   249
+  ]
+ }
+]

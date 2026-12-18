@@ -1,0 +1,133 @@
+[
+ {
+  "row": 4,
+  "ref": "ref_01",
+  "file": "row4_body/D1L_ch13.png",
+  "pdf": "row4_body/D1L_ch13.pdf",
+  "ch": 13,
+  "part": 2,
+  "title": "오래된 지도에서 배우는 것",
+  "desc": "왼쪽 그림 띠(13mm, 짝수 쪽) + 형광펜 문장 큰 인용 + 한 단(표준 그리드)",
+  "pos": "본문 3번째 소제목",
+  "folio": [
+   116
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_01",
+  "file": "row4_body/D1R_ch12.png",
+  "pdf": "row4_body/D1R_ch12.pdf",
+  "ch": 12,
+  "part": 2,
+  "title": "숫자는 비교할 때 뜻이 생긴다",
+  "desc": "오른쪽 그림 띠(13mm, 홀수 쪽) + 형광펜 문장 큰 인용 + 한 단(표준 그리드)",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   109
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_02",
+  "file": "row4_body/D2_ch17.png",
+  "pdf": "row4_body/D2_ch17.pdf",
+  "ch": 17,
+  "part": 3,
+  "title": "다른 사람에게 설명해 보기",
+  "desc": "가운데로 굽이쳐 오르는 연기·불길(직접 그림), 양쪽 단이 윤곽을 따라 흐름",
+  "pos": "본문 6번째 소제목",
+  "folio": [
+   155
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3a_ch30.png",
+  "pdf": "row4_body/D3a_ch30.pdf",
+  "ch": 30,
+  "part": 5,
+  "title": "기록이 남으면 실수가 줄어든다",
+  "desc": "펼침면 ① 위 판화 + 아래 본문, 오른쪽 쪽으로 이어짐",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   266,
+   267
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3b_ch3.png",
+  "pdf": "row4_body/D3b_ch3.pdf",
+  "ch": 3,
+  "part": 1,
+  "title": "처음 읽을 때 보는 것과 다시 읽을 때 보는 것",
+  "desc": "펼침면 ② 왼쪽 위 새떼 + 아래 본문, 오른쪽 위 본문 + 아래 새떼(호이테마 석판화)",
+  "pos": "본문 3번째 소제목",
+  "folio": [
+   24,
+   25
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3e_ch25.png",
+  "pdf": "row4_body/D3e_ch25.pdf",
+  "ch": 25,
+  "part": 4,
+  "title": "표로 정리하면 차이가 보인다",
+  "desc": "펼침면 ⑤ 왼쪽 위 본문 + 아래 새떼, 오른쪽 위 작은 새떼 + 본문(호이테마 석판화)",
+  "pos": "본문 5번째 소제목",
+  "folio": [
+   226,
+   227
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3c_ch42.png",
+  "pdf": "row4_body/D3c_ch42.pdf",
+  "ch": 42,
+  "part": 6,
+  "title": "낡은 방법은 왜 막히는가",
+  "desc": "펼침면 ③ 왼쪽 전면 그림(쪽 번호 없음) + 오른쪽 본문",
+  "pos": "본문 5번째 소제목",
+  "folio": [
+   379
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_03",
+  "file": "row4_body/D3d_ch9.png",
+  "pdf": "row4_body/D3d_ch9.pdf",
+  "ch": 9,
+  "part": 2,
+  "title": "좋은 질문이 길을 연다",
+  "desc": "펼침면 ④ 왼쪽 아래 밀 이삭(쾰러 도감), 오른쪽 위 밀레 그림",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   80,
+   81
+  ]
+ },
+ {
+  "row": 4,
+  "ref": "ref_04",
+  "file": "row4_body/D4_ch28.png",
+  "pdf": "row4_body/D4_ch28.pdf",
+  "ch": 28,
+  "part": 4,
+  "title": "천천히 읽어야 보이는 것",
+  "desc": "텍스트랩 — 드롭캡 + 오른쪽 늘어진 뱀 윤곽 따라 흐름(꼭지는 기본 꼴)",
+  "pos": "본문 4번째 소제목",
+  "folio": [
+   248,
+   249
+  ]
+ }
+]

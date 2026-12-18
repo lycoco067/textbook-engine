@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="'Apple SD Gothic Neo',sans-serif" font-weight="700">
+<rect x="0" y="0" width="960" height="600" rx="22" fill="#ffffff"/>
+<rect x="16" y="16" width="928" height="568" rx="16" fill="none" stroke="#444444" stroke-width="8"/>
+<text x="480" y="82" text-anchor="middle" font-size="26" fill="#333333">부활 두 번 · 눈물 씻음 두 번</text>
+<line x1="70" y1="330" x2="900" y2="330" stroke="#000000" stroke-width="10" stroke-linecap="round"/>
+<line x1="150" y1="330" x2="150" y2="250" stroke="#333333" stroke-width="8" stroke-linecap="round"/>
+<line x1="125" y1="275" x2="175" y2="275" stroke="#333333" stroke-width="8" stroke-linecap="round"/>
+<line x1="440" y1="330" x2="440" y2="225" stroke="#000000" stroke-width="10" stroke-linecap="round"/>
+<line x1="415" y1="250" x2="465" y2="250" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+<line x1="415" y1="272" x2="465" y2="272" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+<line x1="790" y1="330" x2="790" y2="200" stroke="#000000" stroke-width="10" stroke-linecap="round"/>
+<line x1="765" y1="225" x2="815" y2="225" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+<line x1="765" y1="247" x2="815" y2="247" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+<line x1="765" y1="269" x2="815" y2="269" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+<line x1="580" y1="330" x2="580" y2="290" stroke="#333333" stroke-width="6" stroke-linecap="round"/>
+<line x1="745" y1="330" x2="745" y2="290" stroke="#333333" stroke-width="6" stroke-linecap="round"/>
+<path d="M474,314 Q474,286 504,286 L493.0,286 Q523.0,286 523.0,264 Q523.0,286 553.0,286 L542,286 Q572,286 572,314" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+<text x="523.0" y="196" text-anchor="middle" font-size="26" fill="#000000">후 3년 반</text>
+<text x="523.0" y="224" text-anchor="middle" font-size="19" fill="#666666">7월 10일~15일</text>
+<path d="M588,314 Q588,286 618,286 L632.5,286 Q662.5,286 662.5,264 Q662.5,286 692.5,286 L707,286 Q737,286 737,314" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+<text x="662.5" y="196" text-anchor="middle" font-size="26" fill="#000000">천년왕국</text>
+<text x="662.5" y="224" text-anchor="middle" font-size="19" fill="#666666">7월 15일~22일</text>
+<text x="150" y="385" text-anchor="middle" font-size="34" fill="#000000">초림</text>
+<text x="150" y="423" text-anchor="middle" font-size="24" fill="#333333">영혼 구원</text>
+<text x="150" y="458" text-anchor="middle" font-size="20" fill="#666666">유월절 1월 14일</text>
+<text x="150" y="488" text-anchor="middle" font-size="20" fill="#666666">십자가 (계 1:5)</text>
+<text x="440" y="385" text-anchor="middle" font-size="34" fill="#000000">재림</text>
+<text x="440" y="423" text-anchor="middle" font-size="24" fill="#333333">첫째 부활 · 육체 구원</text>
+<text x="440" y="458" text-anchor="middle" font-size="20" fill="#666666">대속죄일 7월 10일 · 일곱째 나팔</text>
+<text x="440" y="488" text-anchor="middle" font-size="20" fill="#666666">눈물 씻음 (계 7:17)</text>
+<text x="790" y="385" text-anchor="middle" font-size="34" fill="#000000">삼림</text>
+<text x="790" y="423" text-anchor="middle" font-size="24" fill="#333333">둘째 부활 · 영육 구원</text>
+<text x="790" y="458" text-anchor="middle" font-size="20" fill="#666666">제8안식일 7월 23일</text>
+<text x="790" y="488" text-anchor="middle" font-size="20" fill="#666666">마지막 나팔 · 백보좌 심판</text>
+<text x="790" y="518" text-anchor="middle" font-size="20" fill="#666666">눈물 씻음 (계 21:4)</text>
+</svg>

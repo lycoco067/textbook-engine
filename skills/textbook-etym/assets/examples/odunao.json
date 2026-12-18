@@ -1,0 +1,7 @@
+{"nodes":[
+ {"id":"a","num":"3600","word":"오뒤나오","greek":"ὀδυνάω","meaning":"고통스러워하다"},
+ {"id":"b","parent":"a","num":"3601","word":"오뒤네","greek":"ὀδύνη","meaning":"아픔, 마지막의 화"},
+ {"id":"c","parent":"b","num":"1461","word":"엥켄트리조","greek":"ἐγκεντρίζω","meaning":"접붙이다"},
+ {"id":"d","parent":"c","num":"1722","word":"엔","greek":"ἐν","meaning":"~에게, ~으로, ~안에"},
+ {"id":"e","parent":"c","num":"2759","word":"켄트론","greek":"κέντρον","meaning":"바늘, 가시"}
+]}

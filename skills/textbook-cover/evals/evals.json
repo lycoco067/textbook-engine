@@ -1,0 +1,23 @@
+{
+  "skill_name": "textbook-cover",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "절기론도 책으로 낼 거야. 전문적인 느낌이랑 절기 느낌 섞어서 핀터레스트 새 크롬 창으로 띄워줘.",
+      "expected_output": "전문서 축 + 절기 주제 축을 섞은 한국어 검색어 3개 내외를 pinterest_open.py로 새 크롬 창에 연다. 보고는 검색어만 1~2줄.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "[캡처 3장 붙임] 이거 추수론 레퍼런스로 넣고, 마지막 거는 후보에 '빛'이라는 하위폴더 만들어서 거기에.",
+      "expected_output": "앞 2장은 claudedocs/추수론/표지시안/ref/ref_1~2 로 복사, 3번째는 claudedocs/교재_표지_레퍼런스_후보/빛/ref_1 로 복사. 원본은 그대로. 순서와 위치를 1~2줄로 보고.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "절기론 표지시안/ref 에 있는 레퍼런스대로 표지 만들어줘. 글꼴은 눈누에서 최대한 비슷한 걸로 받고, ref랑 1:1 비교해서 열어봐. 제목은 '하나님이 정하신 여덟 절기'.",
+      "expected_output": "레퍼런스마다 시안 1장. 눈누 글꼴을 내려받아 font_sheet로 맞대 고른 흔적, covers.html, out/cover_N.png, board.png, compare.png 생성, compare.png를 연다. 작은 본문이 있으면 원고에서 그대로.",
+      "files": []
+    }
+  ]
+}

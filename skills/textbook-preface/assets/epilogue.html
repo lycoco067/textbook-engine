@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8">
+<!-- textbook-preface 스킬 템플릿. build.py가 TITLE·BODY는 책에서, 맺음말 감사·저자·소속·직함·뒷장 인용·인용 출처·출판사 자리는 머리말_취향.md로 채운다. 2면 = 뒷장. -->
+<style>
+@page { size:A4; margin:2.4cm 2.4cm 2.2cm; }
+html,body { margin:0; padding:0; }
+body { font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif; font-weight:700; color:#000; font-size:10.5pt; line-height:1.75; word-break:keep-all; }
+.head-en { font-size:8.5pt; letter-spacing:.28em; color:#444; font-weight:900; }
+h2.head { font-size:20pt; font-weight:900; letter-spacing:.1em; margin:0 0 .3em; }
+.headrule { border-top:1.5px solid #000; margin:.5em 0 1.4em; }
+p { margin:0 0 .85em; text-align:justify; text-indent:1em; orphans:2; widows:2; }
+p.noind { text-indent:0; }
+.sig { margin-top:1.4em; text-align:right; line-height:1.6; }
+.back { page-break-before:always; height:23.5cm; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.back .bq { font-size:15pt; font-weight:900; line-height:1.9; }
+.back .s { font-size:10.5pt; margin-top:.8em; }
+.back .rule { width:30%; border-top:1px solid #000; margin:2.4em 0 1.3em; }
+.back .i { font-size:16pt; font-weight:900; letter-spacing:.5em; text-indent:.5em; }
+</style>
+</head>
+<body>
+  <div class="head-en">EPILOGUE</div>
+  <h2 class="head">맺음말</h2>
+  <div class="headrule"></div>
+  <p class="noind">지금까지 {{TITLE}} 함께 공부하였습니다.</p>
+
+{{BODY}}
+  <p>{{맺음말 감사}}</p>
+
+  <div class="sig">{{소속}} {{직함}}<br>{{저자}}</div>
+
+  <div class="back">
+    <div class="bq">{{뒷장 인용}}</div>
+    <div class="s">{{인용 출처}}</div>
+    <div class="rule"></div>
+    <div class="i">{{출판사}}</div>
+  </div>
+</body>
+</html>

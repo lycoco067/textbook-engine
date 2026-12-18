@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8">
+<!-- textbook-preface 스킬 템플릿. build.py가 BODY는 본문 txt로, 저자·소속·직함·머리말 감사·머리말 목적·PHOTO 자리는 프로젝트 루트의 머리말_취향.md로 채운다. -->
+<style>
+@page { size:A4; margin:2.6cm 2.4cm 2.4cm; }
+html,body { margin:0; padding:0; }
+body { font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif; font-weight:700; color:#000; font-size:11pt; line-height:1.85; word-break:keep-all; }
+.head-en { font-size:8.5pt; letter-spacing:.28em; color:#444; font-weight:900; }
+h2.head { font-size:20pt; font-weight:900; letter-spacing:.1em; margin:0 0 .2em; }
+.headrule { border-top:1.5px solid #000; margin:.5em 0 1.6em; }
+p { margin:0 0 .9em; text-align:justify; text-indent:1em; orphans:2; widows:2; }
+p.noind { text-indent:0; margin-bottom:1.1em; }
+.sig { margin-top:2.4em; text-align:right; font-size:11pt; line-height:1.7; }
+.photo { float:left; width:3cm; margin:.35em 1.2em .6em 0; border:1px solid #999; }
+</style></head>
+<body>
+  <div class="head-en">PREFACE</div>
+  <h2 class="head">머리말</h2>
+  <div class="headrule"></div>
+
+{{PHOTO}}  <p class="noind">안녕하세요. {{소속}} {{직함}} {{저자}}입니다.</p>
+
+  <p>{{머리말 감사}}</p>
+
+  <p>{{머리말 목적}}</p>
+
+{{BODY}}
+  <div class="sig">{{소속}} {{직함}}<br>{{저자}}</div>
+</body></html>
